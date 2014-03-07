@@ -12,8 +12,8 @@ In film development, the highlights consume more developer than dark regions. Th
 
 The other difference is the noticeable increase in saturation. Because color film's multiple layers use the same chemicals, the brightest color components in a region will "steal" developer from the less bright color components, thereby increasing the vividness of the image. But because it's rooted in a physical system, this prevents oversaturation, helping the colors stay natural-looking.
 
-Now you may be wondering: _How did we get these benefits in digital photos?_
+Now you may be wondering: _How does Filmulator bring these benefits to digital photos?_
 
-We quite literally simulate film: from "exposure" of film, to the growth of "silver crystals" within each pixel, to the diffusion of "developer" both between neighboring pixels and with the bulk developer in the tank.
+It quite literally simulates film: from "exposure" of film, to the growth of "silver crystals" within each pixel, to the diffusion of "developer" both between neighboring pixels and with the bulk developer in the tank.
 
-Because all we do is simulate the film development process, we bring all of the positives of film to digital photography, without any negatives. (ha ha ha)
+Because all it does is simulate the film development process, it brings all of the positives of film to digital photography, without any negatives. (ha ha ha)
