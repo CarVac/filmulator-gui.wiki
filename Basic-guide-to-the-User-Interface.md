@@ -2,7 +2,7 @@
 
 The user interface is always topped by five *tabs*, which are
 * [Import](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#import)
-* Organize
+* [Organize](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#organize)
 * Filmulate
 * Output
 * Settings
@@ -50,3 +50,30 @@ The Import tab currently only has a list of sliders and text entry boxes on the 
 * Choose whether to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off.
 * Import. Press this button to begin importing. Pressing it a second time does little harm; it'll scan through the same source directory a second time but it won't actually process the photos a second time.
 * The progress bar. Hover your mouse over it for a numerical version of its progress.
+
+# Organize
+
+The organize tab features a panel on the left for filtering and organizing, a histogram on the top showing how many photos you took on each day, and a view showing you the images you've filtered down to.
+
+## Left panel
+
+### Time zone slider
+The time zone slider controls when midnight is for dividing the photos between different days.
+
+### Calendar
+The calendar lets you select a date to view photos on. The "<<" and ">>" buttons skip by years, while the "<" and ">" buttons skip by months.
+
+### Rating
+This slider lets you hide any images with a rating below the selected value.
+
+## Date histogram
+Each day gets its own bar. The height of the bar is proportional to the logarithm of the number of images taken that day. It's only going to go off the top if you import every frame of a whole day of extremely high speed footage, and realistically import rate is the limitation there.
+
+Drag leftwards and rightwards to scroll, hover to see what the exact date is, and double-click to select a particular day.
+
+## The organize view
+This shows the images on the current day that meet the current ratings requirements.
+
+Hover over a photo to see its filename and capture date. Click on it to select it, which enables you to edit its rating by clicking near the top edge. (More features to come.) Click once more (not on any of the controls) to deselect the image.
+
+Double-click the image to enqueue it.
