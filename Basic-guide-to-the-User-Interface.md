@@ -1,6 +1,6 @@
 # Overview
 
-The user interface is always topped by five *tabs*, which are
+The user interface is always topped by five tabs, which are
 * [Import](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#import)
 * [Organize](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#organize)
 * Filmulate
