@@ -1,7 +1,7 @@
 # Overview
 
 The user interface is always topped by five *tabs*, which are
-* Import
+* [Import](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#import)
 * Organize
 * Filmulate
 * Output
