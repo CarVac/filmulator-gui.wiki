@@ -47,6 +47,6 @@ The Import tab currently only has a list of sliders and text entry boxes on the 
 | AP or A | use AM/PM display. *AP* or *A* will be replaced by either 'AM' or 'PM'. |
 | ap or a | use am/pm display. *ap* or *a* will be replaced by either 'am' or 'pm'. |
 
-* Choose whether to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few immediately, turn this switch off.
+* Choose whether to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off.
 * Import. Press this button to begin importing. Pressing it a second time does little harm; it'll scan through the same source directory a second time but it won't actually process the photos a second time.
 * The progress bar. Hover your mouse over it for a numerical version of its progress.
