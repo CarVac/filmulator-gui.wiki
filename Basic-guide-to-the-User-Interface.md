@@ -21,12 +21,12 @@ Most of these settings are remembered so that when you close the program and reo
 
 Usually you can close the program at any time without problems. If you're currently importing, nothing bad will happen but you will have to start the import over. Anything that was already imported will be skipped over rapidly.
 
-* Set the *Camera UTC Offset* slider to tell the program what time zone the camera is set to. This is remembered across editing sessions so you don't have to change it unless you actually change it on your camera(s).
-* Select a directory to import from. Either type it in, or click on the *Select a Directory* button to use a graphical dialog box. It will recursively search all subdirectories for raw photos.
-* Set the *Local UTC Offset* slider to tell the program what time zone the *photos were taken in*. This does not refer to the time zone setting of the computer you're sitting at. This *only* affects what year/month/day filesystem folders the images are sorted into, in case you ever are accessing the photos using a normal file browser outside of Filmulator.
-* Set the destination directory for the import. For example, you may want to set it to your Photos directory, or a subfolder of that if you want to have the root of your Photos directory clean. If the root directory doesn't exist (say if you typed it in), it will be created.
-* Set an optional destination for a simultaneous backup of your raw files when you import. If this does not exist, (for example, if it's an external hard disk that's not connected) it will not be created and the files will not be backed up.
-* Set the directory structure of the files. This has considerable flexibility. You can use date and time string descriptors (as shown in the below table) as long as they're separated by punctuation, and you can also use words and phrases in 'single quotes'.
+* The *Camera UTC Offset* slider tells the program what time zone the camera is set to. This is remembered across editing sessions so you don't have to change it unless you actually change it on your camera(s).
+* The *Source Directory* text entry box selects a directory to import from. Either type it in, or click on the *Select a Directory* button to use a graphical dialog box. It will recursively search all subdirectories for raw photos.
+* The *Local UTC Offset* slider tells the program what time zone the photos were *taken in*. This does not refer to the time zone setting of the computer you're using. This *only* affects what year/month/day filesystem folders the images are sorted into, in case you ever are accessing the photos using a normal file browser outside of Filmulator.
+* The *Destination Directory text entry box sets the the folder that imported photos will go in. For example, you may want to set it to your Photos directory, or a subfolder of that if you want to have the root of your Photos directory clean. If the root directory doesn't exist (say if you typed it in), it will be created.
+* The optional *Backup Directory* text entry box sets an optional destination for a simultaneous backup of your raw files when you import. If this does not exist, (for example, if it's an external hard disk that's not connected) it will not be created and the files will not be backed up.
+* Set the directory structure of the files. This has considerable flexibility. You can use date and time string descriptors (as shown in the below table) as long as they're separated by punctuation, and you can also use words and phrases in 'single quotes'. Filmulator will not rename the files themselves to prevent filename conflicts you may want to use finer increments of time.
 
 | Expression | Output 
 | ---------- | ------ |
@@ -54,6 +54,12 @@ Usually you can close the program at any time without problems. If you're curren
 * Choose whether to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off.
 * Import. Press this button to begin importing. Pressing it a second time does little harm; it'll scan through the same source directory a second time but it won't actually process the photos a second time.
 * The progress bar. Hover your mouse over it for a numerical version of its progress.
+
+The mechanics of importing are described here:
+* If a file of the same name exists in the same location on the backup already, the new one will not overwrite it.
+* IF there is no file of the same name in the same location on the backup, the file will be copied over.
+* If the file has an exact match in the database, the new version will be copied to the main destination whether or not it is there.
+* If the file does not have an exact match in the database, it will be processed to generate a thumbnail, copied to the destination directory, and entered into the database.
 
 # Organize
 
