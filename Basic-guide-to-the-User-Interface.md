@@ -9,13 +9,17 @@ The user interface is always topped by five tabs, which are
 
 These control the overall mode of the program. You can switch between them at any time without losing work.
 
-At the bottom, in all modes except for Settings, is the *Queue*. The Queue provides a place for images you want to work on.
+At the bottom, in all modes, is the [Queue](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#queue). The queue provides a place for images you want to work on.
 
 Most buttons and tools will have thorough tooltips giving you useful information when you hover over the names; if you forget something these provide a quick reference.
 
 # Import
 
 The Import tab currently only has a list of sliders and text entry boxes on the left hand side.
+
+Most of these settings are remembered so that when you close the program and reopen it, you'll be in the same place. One exception is the import source directory, which you have to choose each time.
+
+Usually you can close the program at any time without problems. If you're currently importing, nothing bad will happen but you will have to start the import over. Anything that was already imported will be skipped over rapidly.
 
 * Set the *Camera UTC Offset* slider to tell the program what time zone the camera is set to. This is remembered across editing sessions so you don't have to change it unless you actually change it on your camera(s).
 * Select a directory to import from. Either type it in, or click on the *Select a Directory* button to use a graphical dialog box. It will recursively search all subdirectories for raw photos.
@@ -76,4 +80,24 @@ This shows the images on the current day that meet the current ratings requireme
 
 Hover over a photo to see its filename and capture date. Click on it to select it, which enables you to edit its rating by clicking near the top edge. (More features to come.) Click once more (not on any of the controls) to deselect the image.
 
-Double-click the image to enqueue it.
+Double-click a photo to enqueue it.
+
+Photos that have had settings changed from their initial ones will have a dark green background instead of gray.
+
+# Queue
+Now is a good time to discuss the queue.
+
+The queue is on the bottom of the screen in all modes. You can drag it to change its size from very small to very large; the images scale to fit.
+
+The contents of the queue, like most of the sliders, remain if you close the program and reopen it. One exception is that while Filmulator is in alpha, there may be database changes large enough to warrant completely clearing the queue upon first launch after an update.
+
+Photos are shown side-by-side in the queue. The most recently enqueued photos are added to the right side. You can either drag the images left and right to scroll, or you can use a mouse wheel (or two-fingered scrolling). Below each photo is a status bar. If the bar is orange, the photo has been edited. If it's blank, it's never had a setting changed from default. If the bar is green, the photo is selected for export (not implemented yet).
+
+To activate an image to operate on, double-click on it. This is *not* kept across sessions; if you restart the program you have to find the image you were working on. The selected image will have an orange bar across the top of its queue entry.
+
+You can right-click on a photo to access several operations in a context menu.
+* The top button is for clearing the entire queue. To prevent accidental activation, it has a timed lockout. To operate it, press the button once, then wait 3 seconds, until "...Wait a moment..." disappears, then click the button while it says "Are you sure?". If you click early while the button reads "...Wait a moment...", it reverts back to the locked initial state. Likewise, if you wait too long after the "Are you sure?" text appears, it will also revert back to the initial state.
+* The next button simply removes that one photo from the queue.
+* The third button allows you to copy all of the processing settings from the selected image. Partial copy is not yet implemented...
+* The fourth button, by default disabled, allows you to paste all of the copied settings onto a selected image. You can do this several times without needing to copy multiple times, but after switching which photo is active or moving a slider in the Filmulate tab, it will 'forget' and you will have to copy again.
+* The bottom row allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
