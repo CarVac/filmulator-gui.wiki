@@ -96,8 +96,8 @@ Photos are shown side-by-side in the queue. The most recently enqueued photos ar
 To activate an image to operate on, double-click on it. This is *not* kept across sessions; if you restart the program you have to find the image you were working on. The selected image will have an orange bar across the top of its queue entry.
 
 You can right-click on a photo to access several operations in a context menu.
-* The top button is for clearing the entire queue. To prevent accidental activation, it has a timed lockout. To operate it, press the button once, then wait 3 seconds, until "...Wait a moment..." disappears, then click the button while it says "Are you sure?". If you click early while the button reads "...Wait a moment...", it reverts back to the locked initial state. Likewise, if you wait too long after the "Are you sure?" text appears, it will also revert back to the initial state.
-* The next button simply removes that one photo from the queue.
-* The third button allows you to copy all of the processing settings from the selected image. Partial copy is not yet implemented...
-* The fourth button, by default disabled, allows you to paste all of the copied settings onto a selected image. You can do this several times without needing to copy multiple times, but after switching which photo is active or moving a slider in the Filmulate tab, it will 'forget' and you will have to copy again.
-* The bottom row allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
+* *Clear entire queue* removes every image from the queue. To prevent accidental activation, it has a timed lockout. To operate it, press the button once, then wait 3 seconds, until "...Wait a moment..." disappears, then click the button while it says "Are you sure?". If you click early while the button reads "...Wait a moment...", it reverts back to the locked initial state. Likewise, if you wait too long after the "Are you sure?" text appears, it will also revert back to the initial state.
+* *Remove from queue* simply removes that one photo from the queue.
+* *Copy all settings* allows you to copy all of the processing settings from the selected image. Partial copy is not yet implemented...
+* *Paste settings*, by default disabled, allows you to paste all of the copied settings onto a selected image. You can do this several times without needing to copy multiple times, but after switching which photo is active or moving a slider in the Filmulate tab, it will 'forget' and you will have to copy again.
+* The bottom row of buttons numbered 0 through 6 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
