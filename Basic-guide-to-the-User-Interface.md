@@ -3,7 +3,7 @@
 The user interface is always topped by five tabs, which are
 * [Import](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#import)
 * [Organize](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#organize)
-* Filmulate
+* [Filmulate](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#filmulate)
 * Output
 * Settings
 
@@ -101,3 +101,42 @@ You can right-click on a photo to access several operations in a context menu.
 * *Copy all settings* allows you to copy all of the processing settings from the selected image. Partial copy is not yet implemented...
 * *Paste settings*, by default disabled, allows you to paste all of the copied settings onto a selected image. You can do this several times without needing to copy multiple times, but after switching which photo is active or moving a slider in the Filmulate tab, it will 'forget' and you will have to copy again.
 * The bottom row of buttons numbered 0 through 6 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
+
+# Filmulate
+The Filmulate tab is where you actually perform edits on photos. This will just give a brief overview of the interface; another article (to be written) describes *how* best to process photos.
+
+## Tool panel
+
+The right side features a panel with a histogram and the controls for various processing parameters. On the top is a histogram of the brightness values for the current image. Below that is a list of processing tools, with a pair of small histograms giving you brightness information at various stages in the processing pipeline. The tools and small histograms are precisely in the order in which they are applied to the photo from top to bottom.
+
+At the bottom are the buttons "Save TIFF" and "Save JPEG". These will save a 16-bit uncompressed TIFF and 8-bit JPEG, respectively, to the same directory the raw file is in. It will be named [image-name]-output.[extension].
+
+## Info bar and navigation
+In top of the main part of the window is, from left to right, a progress bar for the current processing, some information about the currently active photo, then the image rotation buttons followed by zoom navigation buttons.
+
+## Image viewport
+In the main part of the window is the image display viewport. The image is always scaled from the full resolution, allowing you to zoom and pan freely without waiting, and providing an accurate view of how noisy the image is.
+
+To navigate, click and drag the mouse. The image has some 'momentum' so even after flicking, it will glide gently to a stop. If you want to stop it sooner, simply click again to 'grab' it and release without moving the mouse.
+
+Aside from the buttons at the top right, zooming can be performed two ways: by double clicking and by scrolling. Scrolling freely zooms the image about the mouse cursor; you can zoom in until all you can see is one pixel, and you can zoom out until the entire image is smaller than one pixel. Double click will snap the magnification to either fit-to-screen or 1:1.
+
+* Scrolling in always zooms around the mouse cursor. If you zoom in outside of the image, simply drag a bit and it will snap to the nearest edge of the image.
+* Scrolling out zooms about the mouse cursor, except if any border is visible after zooming out, it snaps to the nearest edge. If the image is smaller than the viewport, it will recenter the image.
+* Double-clicking when the image is smaller than the screen will return the image to fit-to-screen.
+* Double-clicking when the image is fit to the screen will zoom to 1:1.
+* Double-clicking when the image is bigger than the screen but less than 1:1 will zoom to 1:1.
+* Double-clicking when the image is 1:1 will return to fit to screen.
+* Double-clicking when the image is bigger than 1:1 will return to 1:1.
+
+# Output
+Nothing's here yet, sorry.
+
+Eventually this will contain output parameters like renaming and numbering, resizing, output sharpening, watermarking, color space transformations, and more. But not now.
+
+# Settings
+Currently there is only one setting: the scale of the user interface. For a high DPI ('retina') screen, a value from 1.2 to 2.0 is typical, depending on how good your eyes are and how dense exactly the display is. This resizes every aspect of the program except for the 1:1 scale, which remains at 1 image pixel to one device pixel.
+
+The reset button on this tool sets it back to the UI scale value from the last time the settings were saved.
+
+Pressing the *Save Settings* button will record the changes; the new scale will not be applied immediately but it will be used the next time the program is started.
