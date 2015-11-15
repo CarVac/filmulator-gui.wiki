@@ -4,8 +4,8 @@ The user interface is always topped by five tabs, which are
 * [Import](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#import)
 * [Organize](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#organize)
 * [Filmulate](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#filmulate)
-* Output
-* Settings
+* [Output](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#output)
+* [Settings](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#settings)
 
 These control the overall mode of the program. You can switch between them at any time without losing work.
 
