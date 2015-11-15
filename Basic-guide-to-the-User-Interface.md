@@ -111,7 +111,7 @@ You can right-click on a photo to access several operations in a context menu.
 * The bottom row of buttons numbered 0 through 6 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
 
 # Filmulate
-The Filmulate tab is where you actually perform edits on photos. This will just give a brief overview of the interface; another article (to be written) describes *how* best to process photos.
+The Filmulate tab is where you actually perform edits on photos. This will just give a brief overview of the interface; [another article](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-Photo-Processing) describes *how* best to process photos.
 
 ## Tool panel
 
