@@ -81,6 +81,8 @@ Each day gets its own bar. The height of the bar is proportional to the logarith
 
 Drag leftwards and rightwards to scroll, hover to see what the exact date is, and double-click to select a particular day.
 
+In the dev branch, the current day is highlighted slightly.
+
 ## The organize view
 This shows the images on the current day that meet the current ratings requirements.
 
