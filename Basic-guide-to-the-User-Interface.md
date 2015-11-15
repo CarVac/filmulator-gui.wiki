@@ -125,15 +125,15 @@ In the main part of the window is the image display viewport. The image is alway
 
 To navigate, click and drag the mouse. The image has some 'momentum' so even after flicking, it will glide gently to a stop. If you want to stop it sooner, simply click again to 'grab' it and release without moving the mouse.
 
-Aside from the buttons at the top right, zooming can be performed two ways: by double clicking and by scrolling. Scrolling freely zooms the image about the mouse cursor; you can zoom in until all you can see is one pixel, and you can zoom out until the entire image is smaller than one pixel. Double click will snap the magnification to either fit-to-screen or 1:1.
+Aside from the buttons at the top right, zooming can be performed two ways: by double clicking and by scrolling. Scrolling will freely zoom the image about the mouse cursor; you can zoom in until all you can see is one pixel, and you can zoom out until the entire image is smaller than one pixel. A double click will snap the magnification to either fit-to-screen or 1:1, useful if you've zoomed in or out too far.
 
 * Scrolling in always zooms around the mouse cursor. If you zoom in outside of the image, simply drag a bit and it will snap to the nearest edge of the image.
 * Scrolling out zooms about the mouse cursor, except if any border is visible after zooming out, it snaps to the nearest edge. If the image is smaller than the viewport, it will recenter the image.
 * Double-clicking when the image is smaller than the screen will return the image to fit-to-screen.
-* Double-clicking when the image is fit to the screen will zoom to 1:1.
-* Double-clicking when the image is bigger than the screen but less than 1:1 will zoom to 1:1.
+* Double-clicking when the image is fit to the screen will zoom to 1:1 about the mouse.
+* Double-clicking when the image is bigger than the screen but less than 1:1 will zoom to 1:1 about the mouse.
 * Double-clicking when the image is 1:1 will return to fit to screen.
-* Double-clicking when the image is bigger than 1:1 will return to 1:1.
+* Double-clicking when the image is bigger than 1:1 will return to 1:1 about the mouse.
 
 # Output
 Nothing's here yet, sorry.
