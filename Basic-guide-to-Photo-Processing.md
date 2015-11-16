@@ -22,3 +22,31 @@ The goal of all of the tools before the pre-filmulation histogram is to optimize
 
 * *Temperature* and *Tint* go together to control white balance. The reset button resets to the defaults of 5200K and 1; it really ought to reset to the camera WB. The Kelvin temperatures are *very* approximate, and for some cameras waaaay off.
 * *Exposure Compensation* should be used like one would use exposure compensation on a camera: to "properly expose the film". In this case, the film is the pre-filmulation histogram immediately below the slider. Consider that like you would your camera histogram: "expose-to-the-right". The main difference is that "underexposure" doesn't result in noise; it merely makes the highlights more linear (they get darkened less).
+
+## Filmulation parameters
+
+After you have "exposed" the film, the program simulates the development of the film. If you're not familiar with the real process of film development, just know that developer is a liquid chemical that gets consumed to make light regions of the film lighter. (Darker, actually, in the case of negative film)
+
+Here's where the magic happens: bright regions consume more of the developer chemical immediately next to the surface of the film. This depletion reduces the rate of development there, reducing the end brightness some. On the other hand, dark regions don't consume much of the developer, and will brighten up more relative to the original ratio.
+
+However, the developer solution also diffuses between adjacent locations on the film, and is also replenished from the bulk liquid that's not actively reacting with the film. The diffusion along the film boosts local contrast, while replenishment from the bulk developer reduces this overall effect.
+
+Now we get to the sliders:
+
+* *Film Area* controls the scale of the diffusion relative to the image size. In real life, the diffusion is relatively constant size, but it will be smaller relative to the image for larger negatives. With this tool, you can control whether you want to emphasize large overall regions, or finer details.
+* *Drama* and *Overdrive* control how much replenishment there is. The higher the drama, the less replenishment occurs, and so the highlights get attenuated more. Overdrive kicks this into high gear to boost the effect.
+
+With the default film area, you can pretty much push drama around as much as you like even with overdrive, but occasionally photos will look overcooked. However, with larger film areas (especially in large format), you should hold back on the drama or else the images will be globally very flat with high contrast edges, approaching the reviled "HDR look". Conversely, though, when you use small film areas you will need to use higher drama than at the default film size.
+
+If you watch the histogram below the Filmulation parameters as you change them, you can see what their effect is on the highlights. You'll see the brightest regions tuck themselves down into the thicker part of the histogram with higher drama settings, and with larger film areas.
+
+## Post-filmulation
+### Black and White clipping points
+The first thing to do after setting the drama is to pick the white clipping point. This is roughly equivalent to choosing the exposure of a print. Lower the whitepoint, and the whole image gets brighter. Raise the whitepoint, and the whole image gets darker.
+
+The black clipping point is used to cut off shadow noise and fog/haze.
+
+### Shadow and Highlight Brightness
+These sliders affect the 25% and 50% points, and are followed up by an overall lightening curve, so that the shadow slider actually affects the midtones as well as the shadows. The highlight slider lightly affects the highlights.
+
+Why is it this way? It's partly legacy, but partly because actually having the two be biased is more useful; I primarily use only the shadow slider.
