@@ -9,7 +9,7 @@ Filmulator's list of tools are ordered strictly in the same sequence that they a
 The goal of all of the tools before the pre-filmulation histogram is to optimize the "exposure" of the simulated film.
 
 * *CA correction* will automatically detect and cancel out minor chromatic aberration. Usually it works magic, and occasionally it barfs all over your image. It's not quite good enough for those mirrorless system lenses that expect to be digitally corrected.
-* *Highlight Recovery* estimates brightnesses higher than what the camera normally records, based on different color channels clipping at different times. Different settings give different results. You can see based on the pre-filmulation histogram how much to change exposure compensation after adjusting this.
+* *Highlight Recovery* estimates brightnesses higher than what the camera normally records, based on different color channels clipping at different times. Different settings give different results. You can see based on the pre-filmulation histogram how much to change exposure compensation after adjusting this. If nothing is clipped, however, highlight recovery will do nothing except slow down the early stages of the pipeline.
 
 | HL Recovery setting | Effect |
 | :---: | --- |
