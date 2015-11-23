@@ -33,6 +33,7 @@ However, the developer solution also diffuses between adjacent locations on the 
 
 Now we get to the sliders:
 
+* *Highlight Rolloff Point* controls where and how gradually highlights begin to roll off. The higher it is, the more sudden the rolloff is. At 1, it just saturates at the very right edge of the histogram. The lower it is, the more gradually they begin to roll off. This has the effect of gently desaturating highlights, which can make highlight clipping less ugly.
 * *Film Area* controls the scale of the diffusion relative to the image size. In real life, the diffusion is relatively constant size, but it will be smaller relative to the image for larger negatives. With this tool, you can control whether you want to emphasize large overall regions, or finer details.
 * *Drama* and *Overdrive* control how much replenishment there is. The higher the drama, the less replenishment occurs, and so the highlights get attenuated more. Overdrive kicks this into high gear to boost the effect.
 
