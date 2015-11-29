@@ -1,6 +1,12 @@
 Welcome to the filmulator-gui wiki!
 
-##  Introduction
+## Links for Starting out
+
+Once you compile the program based on the README, launch the program and read the [user interface overview](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface) to learn your way around the program.
+
+When you start processing images, look at the [photo processing guide](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-Photo-Processing) for the recommended approach to photo editing in Filmulator, which is rather different than most editing applications.
+
+## Introduction
 Does your new camera have more dynamic range than you know what to do with? Is digital photography leaving you somehow unsatisfied? Try Filmulator, which makes the most of your camera's raw output.
 
 ![Standard processing](http://c2.staticflickr.com/7319/12979758815_81b1631354_z.jpg)![Filmulated](http://c2.staticflickr.com/7300/12980188644_85964c3acf_z.jpg)
