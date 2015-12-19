@@ -51,7 +51,8 @@ Usually you can close the program at any time without problems. If you're curren
 | AP or A | use AM/PM display. *AP* or *A* will be replaced by either 'AM' or 'PM'. |
 | ap or a | use am/pm display. *ap* or *a* will be replaced by either 'am' or 'pm'. |
 
-* Choose whether to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off.
+* Choose whether or not to append a hash of the raw file to the end of the filename. This is useful when shooting many pictures a day with multiple cameras of the same brand; otherwise you may get filename conflicts. At the moment, it's not intelligent enough to see that the hash is already there, so turn this off if you're importing from a backup.
+* Choose whether or not to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off.
 * Import. Press this button to begin importing. Pressing it a second time does little harm; it'll scan through the same source directory a second time but it won't actually process the photos a second time.
 * The progress bar. Hover your mouse over it for a numerical version of its progress.
 
@@ -143,8 +144,7 @@ Nothing's here yet, sorry.
 Eventually this will contain output parameters like renaming and numbering, resizing, output sharpening, watermarking, color space transformations, and more. But not now.
 
 # Settings
-Currently there is only one setting: the scale of the user interface. For a high DPI ('retina') screen, a value from 1.2 to 2.0 is typical, depending on how good your eyes are and how dense exactly the display is. This resizes every aspect of the program except for the 1:1 scale, which remains at 1 image pixel to one device pixel.
-
-The reset button on this tool sets it back to the UI scale value from the last time the settings were saved.
+* User Interface Scale: how big relative to the defalut to make the user interface. For a high DPI ('retina') screen, a value from 1.2 to 2.0 is typical, depending on how good your eyes are and how dense exactly the display is. This resizes every aspect of the program except for the 1:1 scale, which remains at 1 image pixel to one device pixel. The reset button on this tool sets it back to the UI scale value from the last time the settings were saved.
+* Smooth editor image: whether or not to _mipmap_ the editor view when zoomed smaller than 1:1. For noisy images and fine things like wires in the sky, turning this off may result in moire patterns or other artifacts. However, turning this on negatively impacts the sharpness of the view, so you may prefer to leave it off, especially on lower-resolution screens.
 
 Pressing the *Save Settings* button will record the changes; the new scale will not be applied immediately but it will be used the next time the program is started.
