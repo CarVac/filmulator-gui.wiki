@@ -20,7 +20,7 @@ The goal of all of the tools before the pre-filmulation histogram is to optimize
 | 3 < x < 9 | This blends the results of 3 and 9 together. |
 | 9 | This does color reconstruction, and gracefully handles yellows. Sometimes blues go crazy. Really slow. |
 
-* *Temperature* and *Tint* go together to control white balance. The reset button resets to the defaults of 5200K and 1; it really ought to reset to the camera WB. The Kelvin temperatures are *very* approximate, and for some cameras waaaay off.
+* *Temperature* and *Tint* go together to control white balance. The reset button resets to the camera's selected WB. The Kelvin temperatures are *very* approximate, and for some cameras waaaay off.
 * *Exposure Compensation* should be used like one would use exposure compensation on a camera: to "properly expose the film". In this case, the film is the pre-filmulation histogram immediately below the slider. Consider that like you would your camera histogram: "expose-to-the-right". The main difference is that "underexposure" doesn't result in noise; it merely makes the highlights more linear (they get darkened less).
 
 ## Filmulation parameters
