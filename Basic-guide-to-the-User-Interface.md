@@ -104,7 +104,7 @@ Now is a good time to discuss the queue.
 
 The queue is on the bottom of the screen in all modes. You can drag it to change its size from very small to very large; the images scale to fit.
 
-![Queue](http://i.imgur.com/5uoNiCT.png)
+![Queue](http://i.imgur.com/iY7snbt.png)
 
 The contents of the queue, like most of the sliders, remain if you close the program and reopen it. One exception is that while Filmulator is in alpha, there may be database changes large enough to warrant completely clearing the queue upon first launch after an update.
 
