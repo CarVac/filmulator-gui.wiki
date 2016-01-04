@@ -4,6 +4,8 @@ Rather than adjusting the sliders and directly seeing effect on the final result
 
 Filmulator's list of tools are ordered strictly in the same sequence that they are applied to the data. Simply work your way down the tools, adjusting and compensating.
 
+![Tool list](http://i.imgur.com/kQstvTE.png)
+
 ## Pre-filmulation
 
 The goal of all of the tools before the pre-filmulation histogram is to optimize the "exposure" of the simulated film.
