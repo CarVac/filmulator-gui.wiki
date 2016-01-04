@@ -117,7 +117,7 @@ You can right-click on a photo to access several operations in a context menu.
 * *Remove from queue* simply removes that one photo from the queue.
 * *Copy all settings* allows you to copy all of the processing settings from the selected image. Partial copy is not yet implemented...
 * *Paste settings*, by default disabled, allows you to paste all of the copied settings onto a selected image. You can do this several times without needing to copy multiple times, but after switching which photo is active or moving a slider in the Filmulate tab, it will 'forget' and you will have to copy again.
-* The bottom row of buttons numbered 0 through 6 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
+* The bottom row of buttons numbered 0 through 5 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
 
 # Filmulate
 
