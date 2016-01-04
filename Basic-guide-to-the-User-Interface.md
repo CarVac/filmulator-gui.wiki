@@ -17,6 +17,8 @@ Most buttons and tools will have thorough tooltips giving you useful information
 
 The Import tab currently only has a list of sliders and text entry boxes on the left hand side.
 
+![Import tool list](http://imgur.com/5uoNiCT)
+
 Most of these settings are remembered so that when you close the program and reopen it, you'll be in the same place. One exception is the import source directory, which you have to choose each time.
 
 Usually you can close the program at any time without problems. If you're currently importing, nothing bad will happen but you will have to start the import over. Anything that was already imported will be skipped over rapidly.
@@ -66,6 +68,8 @@ The mechanics of importing are described here:
 
 The organize tab features a panel on the left for filtering and organizing, a histogram on the top showing how many photos you took on each day, and a view showing you the images you've filtered down to.
 
+![Organize view](http://imgur.com/SnIjM04)
+
 ## Left panel
 
 ### Time zone slider
@@ -97,6 +101,8 @@ Photos that have had settings changed from their initial ones will have a dark g
 Now is a good time to discuss the queue.
 
 The queue is on the bottom of the screen in all modes. You can drag it to change its size from very small to very large; the images scale to fit.
+
+![Queue](http://imgur.com/5uoNiCT)
 
 The contents of the queue, like most of the sliders, remain if you close the program and reopen it. One exception is that while Filmulator is in alpha, there may be database changes large enough to warrant completely clearing the queue upon first launch after an update.
 
