@@ -15,7 +15,7 @@ Most buttons and tools will have thorough tooltips giving you useful information
 
 # Import
 
-![Import overview](http://i.imgur.com/ZpL12AW.png)
+![Import overview](http://i.imgur.com/iQybepy.png)
 
 The Import tab currently only has a list of sliders and text entry boxes on the left hand side.
 
