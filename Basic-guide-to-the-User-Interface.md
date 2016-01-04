@@ -72,7 +72,7 @@ The organize tab features a panel on the left for filtering and organizing, a hi
 
 ## Left panel
 
-### Time zone slider
+### Time zone
 The time zone slider controls when midnight is for dividing the photos between different days.
 
 ### Calendar
