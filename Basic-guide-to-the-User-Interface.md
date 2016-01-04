@@ -15,6 +15,8 @@ Most buttons and tools will have thorough tooltips giving you useful information
 
 # Import
 
+![Import overview](http://i.imgur.com/hXIHUkd.png)
+
 The Import tab currently only has a list of sliders and text entry boxes on the left hand side.
 
 ![Import tool list](http://i.imgur.com/5uoNiCT.png)
@@ -66,9 +68,9 @@ The mechanics of importing are described here:
 
 # Organize
 
-The organize tab features a panel on the left for filtering and organizing, a histogram on the top showing how many photos you took on each day, and a view showing you the images you've filtered down to.
+![Organize overview](http://i.imgur.com/SnIjM04.png)
 
-![Organize view](http://i.imgur.com/SnIjM04.png)
+The organize tab features a panel on the left for filtering and organizing, a histogram on the top showing how many photos you took on each day, and a view showing you the images you've filtered down to.
 
 ## Left panel
 
@@ -118,6 +120,9 @@ You can right-click on a photo to access several operations in a context menu.
 * The bottom row of buttons numbered 0 through 6 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
 
 # Filmulate
+
+![Filmulate overview](http://i.imgur.com/hXIHUkd.png)
+
 The Filmulate tab is where you actually perform edits on photos. This will just give a brief overview of the interface; [another article](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-Photo-Processing) describes *how* best to process photos.
 
 ## Tool panel
