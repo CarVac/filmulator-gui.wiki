@@ -15,22 +15,25 @@ Most buttons and tools will have thorough tooltips giving you useful information
 
 # Import
 
-![Import overview](http://i.imgur.com/iQybepy.png)
+![Import overview](http://i.imgur.com/7gZNuyb.png)
 
 The Import tab currently only has a list of sliders and text entry boxes on the left hand side.
 
-![Import tool list](http://i.imgur.com/5uoNiCT.png)
+![Import tool list](http://i.imgur.com/FWNivBO.png)
 
-Most of these settings are remembered so that when you close the program and reopen it, you'll be in the same place. One exception is the import source directory, which you have to choose each time.
+Most of these settings are remembered so that when you close the program and reopen it, you'll be in the same place. One exception is the source directory or file, which you have to choose each time, and the two sets of radio buttons which default to importing from a directory and importing in place.
 
 Usually you can close the program at any time without problems. If you're currently importing, nothing bad will happen but you will have to start the import over. Anything that was already imported will be skipped over rapidly.
 
-* The *Camera UTC Offset* slider tells the program what time zone the camera is set to. This is remembered across editing sessions so you don't have to change it unless you actually change it on your camera(s).
-* The *Source Directory* text entry box selects a directory to import from. Either type it in, or click on the *Select a Directory* button to use a graphical dialog box. It will recursively search all subdirectories for raw photos.
-* The *Local UTC Offset* slider tells the program what time zone the photos were *taken in*. This does not refer to the time zone setting of the computer you're using. This *only* affects what year/month/day filesystem folders the images are sorted into, in case you ever are accessing the photos using a normal file browser outside of Filmulator.
-* The *Destination Directory* text entry box sets the the folder that imported photos will go in. For example, you may want to set it to your Photos directory, or a subfolder of that if you want to have the root of your Photos directory clean. If the root directory doesn't exist (say if you typed it in), it will be created.
-* The optional *Backup Directory* text entry box sets an optional destination for a simultaneous backup of your raw files when you import. If this does not exist, (for example, if it's an external hard disk that's not connected) it will not be created and the files will not be backed up.
-* Set the directory structure of the files. This has considerable flexibility. You can use date and time string descriptors (as shown in the below table) as long as they're separated by punctuation, and you can also use words and phrases in 'single quotes'. Filmulator currently will not rename the files to prevent filename conflicts. You may want to use finer increments of time, or import in chunks with different directory structures, if filename collisions are likely.
+* The **Camera UTC Offset** slider tells the program what time zone the camera is set to. This is remembered across editing sessions so you don't have to change it unless you actually change it on your camera(s).
+* The **Import Directory**/**Import Files** radio button set lets you choose to import either all the raw files contained within a directory, or just one (or multiple) files.
+* The **Source Directory** text entry box, visible when **Import Directory** is selected, lets you choose a directory to import from. Either type it in, or click on the **Select a Directory** button to use a graphical dialog box. It will recursively search all subdirectories for raw photos.
+* The **Source Files** text entry box, visible when **Import Files** is selected, lets you choose one or more files to import from. You can enter a comma-separated list of absolute file paths, or you can just click on the **Select Files** button to use a graphical dialog box.
+* The **Copy to directory**/**Import in place** radio button set lets you choose to either copy all the files into an organized file structure, or to simply leave them where they are. When choosing to import in place, any irrelevant settings are hidden.
+* The **Local UTC Offset** slider, visible when **Copy to directory** is selected, tells the program what time zone the photos were *taken in*. This does not refer to the time zone setting of the computer you're using. This *only* affects what year/month/day filesystem folders the images are sorted into, in case you ever are accessing the photos using a normal file browser outside of Filmulator.
+* The **Destination Directory** text entry box, visible when **Copy to directory** is selected, sets the folder that imported photos will go in. For example, you may want to set it to your Photos directory, or a subfolder of that if you want to have the root of your Photos directory clean. If the root directory doesn't exist (say if you typed it in), it will be created.
+* The optional **Backup Directory** text entry box, visible when **Copy to directory** is selected, sets an optional destination for a simultaneous backup of your raw files when you import. If this does not exist, (for example, if it's an external hard disk that's not connected) it will not be created and the files will not be backed up.
+* The **Directory Structure** text entry box, visible when **Copy to directory** is selected, sets the directory structure of the files. This has considerable flexibility. You can use date and time string descriptors (as shown in the below table) as long as they're separated by punctuation, and you can also use words and phrases in 'single quotes'. If you expect to be importing large numbers of files into relatively few directories, such as an entire vacation's worth into one dedicated folder, it's suggested to enable the **Append unique identifier** option.
 
 | Expression | Output 
 | ---------- | ------ |
@@ -55,9 +58,9 @@ Usually you can close the program at any time without problems. If you're curren
 | AP or A | use AM/PM display. *AP* or *A* will be replaced by either 'AM' or 'PM'. |
 | ap or a | use am/pm display. *ap* or *a* will be replaced by either 'am' or 'pm'. |
 
-* Choose whether or not to append a hash of the raw file to the end of the filename. This is useful when shooting many pictures a day with multiple cameras of the same brand; otherwise you may get filename conflicts. At the moment, it's not intelligent enough to see that the hash is already there, so turn this off if you're importing from a backup.
-* Choose whether or not to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off.
-* Import. Press this button to begin importing. Pressing it a second time does little harm; it'll scan through the same source directory a second time but it won't actually process the photos a second time.
+* The **Append unique identifier** switch, visible when **Copy to directory** is selected, lets you choose whether or not to append a hash of the raw file to the end of the filename. This is useful when shooting many pictures a day with multiple cameras of the same brand; otherwise you may get filename conflicts. At the moment, it's not intelligent enough to see that the hash is already there, so turn this off if you're importing from a backup.
+* The **Enqueue imported photos** switch lets you choose whether or not to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off.
+* Import. Press this button to begin importing. Pressing it a second time does little harm; it'll rapidly scan through the same source directory a second time but it won't actually process the photos a second time.
 * The progress bar. Hover your mouse over it for a numerical version of its progress.
 
 The mechanics of importing are described here:
