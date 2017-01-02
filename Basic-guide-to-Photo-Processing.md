@@ -1,4 +1,4 @@
-While the user interface is simple and presents a restrained number of sliders, is not used like a typical photo editor, but rather more like film.
+While the user interface is simple and presents a restrained number of sliders, it is not used like a typical photo editor, but rather more like film.
 
 Rather than adjusting the sliders and directly seeing effect on the final result, the workflow is oriented to optimizing the data in several stages, each feeding into the next, with immediate feedback from intermediate histograms.
 
