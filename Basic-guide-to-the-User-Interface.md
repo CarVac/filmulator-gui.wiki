@@ -134,6 +134,18 @@ The right side features a panel with a histogram and the controls for various pr
 
 At the bottom are the buttons "Save TIFF" and "Save JPEG". These will save a 16-bit uncompressed TIFF and 8-bit JPEG, respectively, to the same directory the raw file is in. It will be named [image-name]-output.[extension].
 
+### Sliders
+
+![Slider](http://i.imgur.com/rnSpgpT.png)
+
+Most of the tools are operated by sliders. Either you can click the gray handle and drag to adjust the value, or you can simply left-click on the orange bar and the handle will jump to the mouse location.
+
+To reset the slider to its default value, you can either double-right-click anywhere on the slider handle or bar, or you can click the `[]` button.
+
+If the orange slider bar has black dots in it, then it will snap to those values.
+
+Any other slider may be continuously adjusted. If you wish for additional precision in adjustment, right-click on the tool name to reveal or hide a circular dial. Drag anywhere beginning in the circle (including the small inner circle) to adjust the slider. Clockwise dragging will move the slider to the right, while counterclockwise dragging will move the slider to the left. Eight full revolutions of the circle is equivalent to the full range of slider motion. You may drag with the mouse cursor out of the circle; this can result in extreme precision of adjustments.
+
 ## Info bar and navigation
 In top of the main part of the window is, from left to right, a progress bar for the current processing, some information about the currently active photo, then the image rotation buttons followed by zoom navigation buttons.
 
