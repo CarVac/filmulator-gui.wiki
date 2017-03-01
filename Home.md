@@ -4,6 +4,8 @@ Welcome to the filmulator-gui wiki!
 
 Once you compile the program based on the README, launch the program and read the [user interface overview](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface) to learn your way around the program.
 
+You can also watch this [introductory video](https://www.youtube.com/watch?v=SoWPAY1hXW4) to get an overview of how to use the program.
+
 When you start processing images, look at the [photo processing guide](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-Photo-Processing) for the recommended approach to photo editing in Filmulator, which is rather different than most editing applications.
 
 ## Introduction
