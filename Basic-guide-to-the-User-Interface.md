@@ -58,8 +58,9 @@ Usually you can close the program at any time without problems. If you're curren
 | AP or A | use AM/PM display. *AP* or *A* will be replaced by either 'AM' or 'PM'. |
 | ap or a | use am/pm display. *ap* or *a* will be replaced by either 'am' or 'pm'. |
 
-* The **Append unique identifier** switch, visible when **Copy to directory** is selected, lets you choose whether or not to append a hash of the raw file to the end of the filename. This is useful when shooting many pictures a day with multiple cameras of the same brand; otherwise you may get filename conflicts. At the moment, it's not intelligent enough to see that the hash is already there, so turn this off if you're importing from a backup.
-* The **Enqueue imported photos** switch lets you choose whether or not to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off.
+* The **Append unique identifier** switch, visible when **Copy to directory** is selected, lets you choose whether or not to append a hash of the raw file to the end of the filename. This is useful when shooting many pictures a day with multiple cameras of the same brand; otherwise you may get filename conflicts.
+* The **Update file locations** switch, visible when **Import in place** is selected, will go through the selected files and update their locations as recorded in the database, if they already exist. This is useful for managing backups: periodically use `rsync` to copy your main photo directory (and exported images!) to an external hard disk, and then import-in-place with updated file locations. After you do this, you can delete the photos from your main processing directory. Simply reconnect your external if you want to have access to the photos in Filmulator.
+* The **Enqueue imported photos** switch lets you choose whether or not to enqueue each photo as it is imported, or to wait until later to enqueue them. If you only want to process a few out of a big import batch, turn this switch off. When updating file locations en masse (see previous bullet), it's suggested that you turn this off.
 * Import. Press this button to begin importing. Pressing it a second time does little harm; it'll rapidly scan through the same source directory a second time but it won't actually process the photos a second time.
 * The progress bar. Hover your mouse over it for a numerical version of its progress.
 
@@ -68,6 +69,10 @@ The mechanics of importing are described here:
 * IF there is no file of the same name in the same location on the backup, the file will be copied over.
 * If the file has an exact match in the database, the new version will be copied to the main destination whether or not it is there.
 * If the file does not have an exact match in the database, it will be processed to generate a thumbnail, copied to the destination directory, and entered into the database.
+
+If updating the file locations:
+* If a file shares the same contents as one that already exists in the database, the database will change that photo's entry to point at the newly imported file.
+* If the file does not have the same contents as one that already exists in the database, it will be ignored.
 
 # Organize
 
