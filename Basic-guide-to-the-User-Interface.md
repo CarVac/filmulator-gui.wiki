@@ -155,7 +155,9 @@ Any other slider may be continuously adjusted. If you wish for additional precis
 In top of the main part of the window is, from left to right, a progress bar for the current processing, some information about the currently active photo, then the image rotation buttons followed by zoom navigation buttons.
 
 ## Image viewport
-In the main part of the window is the image display viewport. The image is always scaled from the full resolution, allowing you to zoom and pan freely without waiting, and providing an accurate view of how noisy the image is.
+In the main part of the window is the image display viewport. The image as processed is always scaled from the full resolution, allowing you to zoom and pan freely without waiting, and providing an accurate view of how noisy the image is.
+
+When an image is first selected, a thumbnail view is provided for immediate feedback. Once the image is processed, it will then be shown at full resolution.
 
 To navigate, click and drag the mouse. The image has some 'momentum' so even after flicking, it will glide gently to a stop. If you want to stop it sooner, simply click again to 'grab' it and release without moving the mouse.
 
