@@ -94,9 +94,9 @@ This slider lets you hide any images with a rating below the selected value.
 ## Date histogram
 Each day gets its own bar. The height of the bar is proportional to the logarithm of the number of images taken that day. It's only going to go off the top if you import every frame of a whole day of extremely high speed footage, and realistically import rate is the limitation there.
 
-Drag leftwards and rightwards to scroll, hover to see what the exact date is, and double-click to select a particular day.
+Drag leftwards and rightwards to scroll, hover to see what the exact date is, and double-click to select a particular day. If you wish to view photos from a range of dates, double-click on one end of the desired range, and then either right-click or shift-click on the other end of the range. This will show images from all of the days selected. If you right-click or shift-click again, it will select a new range based on the last date you double-clicked on.
 
-In the dev branch, the current day is highlighted slightly.
+If you wish to cancel the date range selection, either double-click on a new date or select a day from the calendar in the left panel.
 
 ## The organize view
 This shows the images on the current day that meet the current ratings requirements.
