@@ -129,7 +129,7 @@ You can right-click on a photo to access several operations in a context menu.
 
 # Filmulate
 
-![Filmulate overview](http://i.imgur.com/hXIHUkd.png)
+![Filmulate overview](https://i.imgur.com/EK6GrzH.png)
 
 The Filmulate tab is where you actually perform edits on photos. This will just give a brief overview of the interface; [another article](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-Photo-Processing) describes *how* best to process photos.
 
@@ -170,6 +170,33 @@ Aside from the buttons at the top right, zooming can be performed two ways: by d
 * Double-clicking when the image is bigger than the screen but less than 1:1 will zoom to 1:1 about the mouse.
 * Double-clicking when the image is 1:1 will return to fit to screen.
 * Double-clicking when the image is bigger than 1:1 will return to 1:1 about the mouse.
+
+## Cropping
+
+In order to crop a photo, click the "Crop" button at the top of the image.
+
+The functionality is demonstrated in [this video](https://www.youtube.com/watch?v=xtjKGmew78k).
+
+When first cropping an untouched image, not much appears to change. You will be able to pan and zoom as usual. However, if you move the mouse near the borders of the image, purple and blue grab handles will appear. Click and drag these in order to resize the crop area. When the crop is smaller than the original image, a semi-transparent crop mask will appear to show the boundaries of the crop. This changes color to match the background color of the viewport.
+
+In addition to basic resizing of the crop area, keyboard modifiers can change the behavior.
+
+For the corner grab handles:
+
+* Holding Shift while dragging will cause the aspect ratio of the crop area to snap to the closest among a selection of common aspect ratios. This eliminates the need to pre-select the aspect ratio and whether you want the crop to be portrait or landscape orientation.
+* Holding Ctrl while dragging will cause the aspect ratio to be held constant at whatever it currently is, even if the mouse moves off the current diagonal or if Shift is held.
+
+For the side grab handles:
+
+* Holding Ctrl while dragging will cause the crop area to slide purely vertically, if you're manipulating the top or bottom grab handles, or horizontally, in case you're holding the right or left grab handles. You can go back to resizing if you want by simply releasing Ctrl.
+* Holding Shift while Ctrl-dragging will cause the crop area to snap to the center in that direction, should you come near it. If you're resizing using a side handle, Shift does nothing without Ctrl being pressed.
+
+In addition, dragging within the crop area is affected by modifiers:
+
+* Holding Ctrl while dragging will enable omnidirectional dragging of the crop area, instead of causing the view to pan around.
+* Holding Shift while Ctrl-dragging the crop area causes it to snap to both vertical and horizontal center independently, if approached.
+
+When you're finished cropping, click the same button you clicked to begin cropping, which is now labeled "Finish Crop". The image will then have the cropped portions eliminated from view until you begin cropping again.
 
 # Output
 Nothing's here yet, sorry.
