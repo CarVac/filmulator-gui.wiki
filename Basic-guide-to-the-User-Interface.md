@@ -179,6 +179,8 @@ The functionality is demonstrated in [this video](https://www.youtube.com/watch?
 
 When first cropping an untouched image, not much appears to change. You will be able to pan and zoom as usual. However, if you move the mouse near the borders of the image, purple and blue grab handles will appear. Click and drag these in order to resize the crop area. When the crop is smaller than the original image, a semi-transparent crop mask will appear to show the boundaries of the crop. This changes color to match the background color of the viewport.
 
+When cropping, the photo metadata display is replaced with information about the crop, the height and width as well as the offsets away from the center of the image in both vertical and horizontal directions.
+
 In addition to basic resizing of the crop area, keyboard modifiers can change the behavior.
 
 For the corner grab handles:
