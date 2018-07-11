@@ -155,7 +155,7 @@ Any other slider may be continuously adjusted. If you wish for additional precis
 In top of the main part of the window is, from left to right, a progress bar for the current processing, some information about the currently active photo, then the crop button, image rotation buttons, and finally the zoom navigation buttons.
 
 ## Image viewport
-In the main part of the window is the image display viewport. The image as processed is always scaled from the full resolution, allowing you to zoom and pan freely without waiting, and providing an accurate view of how noisy the image is.
+In the main part of the window is the image display viewport. The image is always shown scaled from the full resolution, allowing you to zoom and pan freely without waiting, and providing an accurate view of how noisy the image is. When you change a processing parameter, by default, it quickly renders a lower resolution preview for greater responsiveness before working on the full image.
 
 When an image is first selected, a thumbnail view is provided for immediate feedback. Once the image is processed, it will then be shown at full resolution.
 
@@ -170,6 +170,10 @@ Aside from the buttons at the top right, zooming can be performed two ways: by d
 * Double-clicking when the image is bigger than the screen but less than 1:1 will zoom to 1:1 about the mouse.
 * Double-clicking when the image is 1:1 will return to fit to screen.
 * Double-clicking when the image is bigger than 1:1 will return to 1:1 about the mouse.
+
+## Background Brightness
+
+This slider is useful for previewing how the image looks on different lightness backgrounds. Setting the background to white is useful for previewing how an image might look when printed.
 
 ## Cropping
 
