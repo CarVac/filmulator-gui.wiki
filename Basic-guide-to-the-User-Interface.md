@@ -93,6 +93,9 @@ The calendar lets you select a date to view photos on. The "<<" and ">>" buttons
 ### Min and Max Rating
 These sliders let you hide any images with a rating below and above the selected values.
 
+### Enqueue All
+This button lets you instantly place all images currently in the date range that meet the rating criteria in the queue.
+
 ## Date histogram
 Each day gets its own bar. The height of the bar is proportional to the logarithm of the number of images taken that day. It's only going to go off the top if you import every frame of a whole day of extremely high speed footage, and realistically import rate is the limitation there.
 
