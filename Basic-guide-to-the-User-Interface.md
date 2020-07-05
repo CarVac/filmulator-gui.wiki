@@ -15,11 +15,11 @@ Most buttons and tools will have thorough tooltips giving you useful information
 
 # Import
 
-![Import overview](http://i.imgur.com/7gZNuyb.png)
+![Import overview](https://i.imgur.com/4eLUa0q.png)
 
 The Import tab currently only has a list of sliders and text entry boxes on the left hand side.
 
-![Import tool list](http://i.imgur.com/FWNivBO.png)
+![Import tool list](https://i.imgur.com/MilNhUg.png)
 
 Most of these settings are remembered so that when you close the program and reopen it, you'll be in the same place. One exception is the source directory or file, which you have to choose each time, and the two sets of radio buttons which default to importing from a directory and importing in place.
 
@@ -34,6 +34,8 @@ Usually you can close the program at any time without problems. If you're curren
 * The **Destination Directory** text entry box, visible when **Copy to directory** is selected, sets the folder that imported photos will go in. For example, you may want to set it to your Photos directory, or a subfolder of that if you want to have the root of your Photos directory clean. If the root directory doesn't exist (say if you typed it in), it will be created.
 * The optional **Backup Directory** text entry box, visible when **Copy to directory** is selected, sets an optional destination for a simultaneous backup of your raw files when you import. If this does not exist, (for example, if it's an external hard disk that's not connected) it will not be created and the files will not be backed up.
 * The **Directory Structure** text entry box, visible when **Copy to directory** is selected, sets the directory structure of the files. This has considerable flexibility. You can use date and time string descriptors (as shown in the below table) as long as they're separated by punctuation, and you can also use words and phrases in 'single quotes'. If you expect to be importing large numbers of files into relatively few directories, such as an entire vacation's worth into one dedicated folder, it's suggested to enable the **Append unique identifier** option.
+
+If you see a warning triangle, such as for *Source Directory* and *Destination Directory* in the screenshots above, hover over the text box and a tooltip will explain what needs to be done to remedy the issue.
 
 | Expression | Output 
 | ---------- | ------ |
@@ -76,7 +78,7 @@ If updating the file locations:
 
 # Organize
 
-![Organize overview](http://i.imgur.com/SnIjM04.png)
+![Organize overview](https://i.imgur.com/mxK7yVG.png)
 
 The organize tab features a panel on the left for filtering and organizing, a histogram on the top showing how many photos you took on each day, and a view showing you the images you've filtered down to.
 
@@ -88,8 +90,8 @@ The time zone slider controls when midnight is for dividing the photos between d
 ### Calendar
 The calendar lets you select a date to view photos on. The "<<" and ">>" buttons skip by years, while the "<" and ">" buttons skip by months.
 
-### Rating
-This slider lets you hide any images with a rating below the selected value.
+### Min and Max Rating
+These sliders let you hide any images with a rating below and above the selected values.
 
 ## Date histogram
 Each day gets its own bar. The height of the bar is proportional to the logarithm of the number of images taken that day. It's only going to go off the top if you import every frame of a whole day of extremely high speed footage, and realistically import rate is the limitation there.
@@ -112,7 +114,7 @@ Now is a good time to discuss the queue.
 
 The queue is on the bottom of the screen in all modes. You can drag it to change its size from very small to very large; the images scale to fit.
 
-![Queue](http://i.imgur.com/iY7snbt.png)
+![Queue](https://i.imgur.com/pzCWSFZ.png)
 
 The contents of the queue, like most of the sliders, remain if you close the program and reopen it. One exception is that while Filmulator is in alpha, there may be database changes large enough to warrant completely clearing the queue upon first launch after an update.
 
@@ -121,15 +123,16 @@ Photos are shown side-by-side in the queue. The most recently enqueued photos ar
 To activate an image to operate on, double-click on it. This is *not* kept across sessions; if you restart the program you have to find the image you were working on. The selected image will have an orange bar across the top of its queue entry.
 
 You can right-click on a photo to access several operations in a context menu.
+* *Forget photos* will cause Filmulator to forget about all photos that are marked with an X and are currently in the queue. This will not delete any files, but it will forget the processing parameters used for those files.
 * *Clear entire queue* removes every image from the queue. To prevent accidental activation, it has a timed lockout. To operate it, press the button once, then wait 3 seconds, until "...Wait a moment..." disappears, then click the button while it says "Are you sure?". If you click early while the button reads "...Wait a moment...", it reverts back to the locked initial state. Likewise, if you wait too long after the "Are you sure?" text appears, it will also revert back to the initial state.
 * *Remove from queue* simply removes that one photo from the queue.
 * *Copy all settings* allows you to copy all of the processing settings from the selected image. Partial copy is not yet implemented...
 * *Paste settings*, by default disabled, allows you to paste all of the copied settings onto a selected image. You can do this several times without needing to copy multiple times, but after switching which photo is active or moving a slider in the Filmulate tab, it will 'forget' and you will have to copy again.
-* The bottom row of buttons numbered 0 through 5 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out.
+* The bottom row of buttons X and 0 through 5 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out. If you set the rating to X, that makes the image eligible for forgetting as long as it remains in the queue.
 
 # Filmulate
 
-![Filmulate overview](https://i.imgur.com/EK6GrzH.png)
+![Filmulate overview](https://i.imgur.com/IhvG8IH.png)
 
 The Filmulate tab is where you actually perform edits on photos. This will just give a brief overview of the interface; [another article](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-Photo-Processing) describes *how* best to process photos.
 
@@ -141,13 +144,13 @@ At the bottom are the buttons "Save TIFF" and "Save JPEG". These will save a 16-
 
 ### Sliders
 
-![Slider](http://i.imgur.com/rnSpgpT.png)
+![Slider](https://i.imgur.com/HybloqT.png)
 
 Most of the tools are operated by sliders. Either you can click the gray handle and drag to adjust the value, or you can simply left-click on the orange bar and the handle will jump to the mouse location.
 
 To reset the slider to its default value, you can either double-right-click anywhere on the slider handle or bar, or you can click the `[]` button.
 
-If the orange slider bar has black dots in it, then it will snap to those values.
+If the orange slider bar has black dots in it, then it will snap to those discrete values.
 
 Any other slider may be continuously adjusted. If you wish for additional precision in adjustment, right-click on the tool name to reveal or hide a circular dial. Drag anywhere beginning in the circle (including the small inner circle) to adjust the slider. Clockwise dragging will move the slider to the right, while counterclockwise dragging will move the slider to the left. Eight full revolutions of the circle is equivalent to the full range of slider motion. You may drag with the mouse cursor out of the circle; this can result in extreme precision of adjustments.
 
@@ -171,49 +174,17 @@ Aside from the buttons at the top right, zooming can be performed two ways: by d
 * Double-clicking when the image is 1:1 will return to fit to screen.
 * Double-clicking when the image is bigger than 1:1 will return to 1:1 about the mouse.
 
-## Background Brightness
-
-This slider is useful for previewing how the image looks on different lightness backgrounds. Setting the background to white is useful for previewing how an image might look when printed.
-
-## Cropping
-
-In order to crop a photo, click the "Crop" button at the top of the image.
-
-The functionality is demonstrated in [this video](https://www.youtube.com/watch?v=xtjKGmew78k).
-
-When first cropping an untouched image, not much appears to change. You will be able to pan and zoom as usual. However, if you move the mouse near the borders of the image, purple and blue grab handles will appear. Click and drag these in order to resize the crop area. When the crop is smaller than the original image, a semi-transparent crop mask will appear to show the boundaries of the crop. This changes color to match the background color of the viewport.
-
-When cropping, the photo metadata display is replaced with information about the crop, the height and width as well as the offsets away from the center of the image in both vertical and horizontal directions.
-
-In addition to basic resizing of the crop area, keyboard modifiers can change the behavior.
-
-For the corner grab handles:
-
-* Holding Shift while dragging will cause the aspect ratio of the crop area to snap to the closest among a selection of common aspect ratios. This eliminates the need to pre-select the aspect ratio and whether you want the crop to be portrait or landscape orientation.
-* Holding Ctrl while dragging will cause the aspect ratio to be held constant at whatever it currently is, even if the mouse moves off the current diagonal or if Shift is held.
-
-For the side grab handles:
-
-* Holding Ctrl while dragging will cause the crop area to slide purely vertically, if you're manipulating the top or bottom grab handles, or horizontally, in case you're holding the right or left grab handles. You can go back to resizing if you want by simply releasing Ctrl.
-* Holding Shift while Ctrl-dragging will cause the crop area to snap to the center in that direction, should you come near it. If you're resizing using a side handle, Shift does nothing without Ctrl being pressed.
-
-In addition, dragging within the crop area is affected by modifiers:
-
-* Holding Ctrl while dragging will enable omnidirectional dragging of the crop area, instead of causing the view to pan around.
-* Holding Shift while Ctrl-dragging the crop area causes it to snap to both vertical and horizontal center independently, if approached.
-
-When you're finished cropping, click the same button you clicked to begin cropping, which is now labeled "Finish Crop". The image will then have the cropped portions eliminated from view until you begin cropping again.
-
-# Output
-Nothing's here yet, sorry.
-
-Eventually this will contain output parameters like renaming and numbering, resizing, output sharpening, watermarking, color space transformations, and more. But not now.
 
 # Settings
-* User Interface Scale: how big relative to the default to make the user interface. For a high DPI ('retina') screen, a value from 1.2 to 2.0 is typical, depending on how good your eyes are and how dense exactly the display is. This resizes every aspect of the program except for the 1:1 scale, which remains at 1 image pixel to one device pixel. The reset button on this tool sets it back to the UI scale value from the last time the settings were saved.
-* Smooth editor image: whether or not to _mipmap_ the editor view when zoomed smaller than 1:1. For noisy images and fine things like wires in the sky, turning this off may result in moire patterns or other artifacts. However, turning this on negatively impacts the sharpness of the view, so you may prefer to leave it off, especially on lower-resolution screens.
-* Reduce memory usage: Do not keep intermediate computational results in the full size image. This dramatically reduces responsiveness when not rendering a small preview, but also dramatically reduces steady state memory consumption when working on large images.
-* Render small preview first: To make the view respond more quickly to slider motion, render and display a low-resolution preview before proceeding to work on the full resolution preview. This defaults to on; there's really no reason to ever turn this off.
-* Preview render resolution: You can select the size of the preview you would like. Smaller resolution here looks softer but responds more quickly, while higher resolution looks sharper but reduces responsiveness. The default is 1500 pixels on the long side.
+* *User Interface Scale*: how big relative to the default to make the user interface. For a high DPI ('retina') screen, a value from 1.2 to 2.0 is typical, depending on how good your eyes are and how dense exactly the display is. This resizes every aspect of the program except for the 1:1 scale, which remains at 1 image pixel to one device pixel. The reset button on this tool sets it back to the UI scale value from the last time the settings were saved.
+* *Smooth editor image*: whether or not to _mipmap_ the editor view when zoomed smaller than 1:1. For noisy images and fine things like wires in the sky, turning this off may result in moire patterns or other artifacts. However, turning this on negatively impacts the sharpness of the view, so you may prefer to leave it off, especially on lower-resolution screens.
+* *Reduce memory usage*: Do not keep intermediate computational results in the full size image. This dramatically reduces responsiveness when not rendering a small preview, but also dramatically reduces steady state memory consumption when working on large images.
+* *Render small preview first*: To make the view respond more quickly to slider motion, render and display a low-resolution preview before proceeding to work on the full resolution preview. This defaults to on; there's really no reason to ever turn this off.
+* *Preview render resolution*: You can select the size of the preview you would like. Smaller resolution here looks softer but responds more quickly, while higher resolution looks sharper but reduces responsiveness. The default is 1500 pixels on the long side.
 
 Pressing the *Save Settings* button will record the changes. *User Interface Scale*, *Reduce memory usage*, *Render small preview first*, and *Preview render resolution* will not change until the program is restarted, but smoothing of the editor image will be applied immediately.
+
+In the second column of the *Settings* tab you'll find tools that relate to Lensfun, the database of lens corrections.
+
+* *Check for lens correction updates* lets you find out whether there are new lens corrections available.
+* *Update lens correction database* will download the latest database to your computer. Restart Filmulator after doing this to take advantage of the new lens correction info.
