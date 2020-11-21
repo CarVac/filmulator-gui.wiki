@@ -15,9 +15,11 @@ Most buttons and tools will have thorough tooltips giving you useful information
 
 # Import
 
-![Import overview](https://i.imgur.com/4eLUa0q.png)
+![Import overview](https://i.imgur.com/bWT4dsg.png)
 
-The Import tab currently only has a list of sliders and text entry boxes on the left hand side.
+The Import tab has a list of sliders and text entry boxes on the left, and some preset buttons on the right.
+
+If any of the presets fits your use case, press the corresponding button and it will set up Filmulator to import in the way that you need.
 
 ![Import tool list](https://i.imgur.com/MilNhUg.png)
 
@@ -131,6 +133,8 @@ You can right-click on a photo to access several operations in a context menu.
 * *Paste settings*, by default disabled, allows you to paste all of the copied settings onto a selected image. You can do this several times without needing to copy multiple times, but after switching which photo is active or moving a slider in the Filmulate tab, it will 'forget' and you will have to copy again.
 * The bottom row of buttons X and 0 through 5 allows you to give the selected photo a rating (which carries over to the Organize tab). The current rating is grayed out. If you set the rating to X, that makes the image eligible for forgetting as long as it remains in the queue.
 
+When on the Filmulate tab, you can switch between active images by pressing right or left. You can also adjust the rating of the current image by pressing up or down, or alternately by pressing X or 0 through 5 to directly set the rating.
+
 # Filmulate
 
 ![Filmulate overview](https://i.imgur.com/IhvG8IH.png)
@@ -178,6 +182,7 @@ Aside from the buttons at the top right, zooming can be performed two ways: by d
 
 # Settings
 * *User Interface Scale*: how big relative to the default to make the user interface. For a high DPI ('retina') screen, a value from 1.2 to 2.0 is typical, depending on how good your eyes are and how dense exactly the display is. This resizes every aspect of the program except for the 1:1 scale, which remains at 1 image pixel to one device pixel. The reset button on this tool sets it back to the UI scale value from the last time the settings were saved.
+* *Use system language*: turning this switch off will set Filmulator's user interface language to English instead of whatever language your computer is set for.
 * *Smooth editor image*: whether or not to _mipmap_ the editor view when zoomed smaller than 1:1. For noisy images and fine things like wires in the sky, turning this off may result in moire patterns or other artifacts. However, turning this on negatively impacts the sharpness of the view, so you may prefer to leave it off, especially on lower-resolution screens.
 * *Reduce memory usage*: Do not keep intermediate computational results in the full size image. This dramatically reduces responsiveness when not rendering a small preview, but also dramatically reduces steady state memory consumption when working on large images.
 * *Render small preview first*: To make the view respond more quickly to slider motion, render and display a low-resolution preview before proceeding to work on the full resolution preview. This defaults to on; there's really no reason to ever turn this off.
