@@ -78,7 +78,7 @@ If updating the file locations:
 
 # Organize
 
-![Organize overview](https://i.imgur.com/mxK7yVG.png)
+![Organize overview](https://i.imgur.com/8CkRjcw.png)
 
 The organize tab features a panel on the left for filtering and organizing, a histogram on the top showing how many photos you took on each day, and a view showing you the images you've filtered down to.
 
@@ -86,9 +86,6 @@ The organize tab features a panel on the left for filtering and organizing, a hi
 
 ### Time zone
 The time zone slider controls when midnight is for dividing the photos between different days.
-
-### Calendar
-The calendar lets you select a date to view photos on. The "<<" and ">>" buttons skip by years, while the "<" and ">" buttons skip by months.
 
 ### Min and Max Rating
 These sliders let you hide any images with a rating below and above the selected values.
@@ -100,6 +97,8 @@ This button lets you instantly place all images currently in the date range that
 Each day gets its own bar. The height of the bar is proportional to the logarithm of the number of images taken that day. It's only going to go off the top if you import every frame of a whole day of extremely high speed footage, and realistically import rate is the limitation there.
 
 Drag leftwards and rightwards to scroll, hover to see what the exact date is, and double-click to select a particular day. If you wish to view photos from a range of dates, double-click on one end of the desired range, and then either right-click or shift-click on the other end of the range. This will show images from all of the days selected. If you right-click or shift-click again, it will select a new range based on the last date you double-clicked on.
+
+You can also navigate the date histogram using the arrow keys. When on the Organize tab, the left and right arrows will switch the selected day, and holding shift while doing that will let you select a range of dates.
 
 If you wish to cancel the date range selection, either double-click on a new date or select a day from the calendar in the left panel.
 
@@ -137,7 +136,7 @@ When on the Filmulate tab, you can switch between active images by pressing righ
 
 # Filmulate
 
-![Filmulate overview](https://i.imgur.com/IhvG8IH.png)
+![Filmulate overview](https://i.imgur.com/uHqdVES.png)
 
 The Filmulate tab is where you actually perform edits on photos. This will just give a brief overview of the interface; [another article](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-Photo-Processing) describes *how* best to process photos.
 
@@ -160,7 +159,7 @@ If the orange slider bar has black dots in it, then it will snap to those discre
 Any other slider may be continuously adjusted. If you wish for additional precision in adjustment, right-click on the tool name to reveal or hide a circular dial. Drag anywhere beginning in the circle (including the small inner circle) to adjust the slider. Clockwise dragging will move the slider to the right, while counterclockwise dragging will move the slider to the left. Eight full revolutions of the circle is equivalent to the full range of slider motion. You may drag with the mouse cursor out of the circle; this can result in extreme precision of adjustments.
 
 ## Info bar and navigation
-In top of the main part of the window is, from left to right, a progress bar for the current processing, some information about the currently active photo, then the crop button, image rotation buttons, and finally the zoom navigation buttons.
+In top of the main part of the window is, from left to right, a progress bar for the current processing, some information about the currently active photo, then buttons for changing the background brightness, white balance sampling, cropping, and image rotation and leveling.
 
 ## Image viewport
 In the main part of the window is the image display viewport. The image is always shown scaled from the full resolution, allowing you to zoom and pan freely without waiting, and providing an accurate view of how noisy the image is. When you change a processing parameter, by default, it quickly renders a lower resolution preview for greater responsiveness before working on the full image.
@@ -169,7 +168,7 @@ When an image is first selected, a thumbnail view is provided for immediate feed
 
 To navigate, click and drag the mouse. The image has some 'momentum' so even after flicking, it will glide gently to a stop. If you want to stop it sooner, simply click again to 'grab' it and release without moving the mouse.
 
-Aside from the buttons at the top right, zooming can be performed two ways: by double clicking and by scrolling. Scrolling will freely zoom the image about the mouse cursor; you can zoom in until all you can see is one pixel, and you can zoom out until the entire image is smaller than one pixel. A double click will snap the magnification to either fit-to-screen or 1:1, useful if you've zoomed in or out too far.
+Zooming can be performed two ways: by double clicking and by scrolling. Scrolling will freely zoom the image about the mouse cursor; you can zoom in until all you can see is one pixel, and you can zoom out until the entire image is smaller than one pixel. A double click will snap the magnification to either fit-to-screen or 1:1, useful if you've zoomed in or out too far.
 
 * Scrolling in always zooms around the mouse cursor. If you zoom in outside of the image, simply drag a bit and it will snap to the nearest edge of the image.
 * Scrolling out zooms about the mouse cursor, except if any border is visible after zooming out, it snaps to the nearest edge. If the image is smaller than the viewport, it will recenter the image.
@@ -185,12 +184,16 @@ Aside from the buttons at the top right, zooming can be performed two ways: by d
 * *Use system language*: turning this switch off will set Filmulator's user interface language to English instead of whatever language your computer is set for.
 * *Smooth editor image*: whether or not to _mipmap_ the editor view when zoomed smaller than 1:1. For noisy images and fine things like wires in the sky, turning this off may result in moire patterns or other artifacts. However, turning this on negatively impacts the sharpness of the view, so you may prefer to leave it off, especially on lower-resolution screens.
 * *Reduce memory usage*: Do not keep intermediate computational results in the full size image. This dramatically reduces responsiveness when not rendering a small preview, but also dramatically reduces steady state memory consumption when working on large images.
-* *Render small preview first*: To make the view respond more quickly to slider motion, render and display a low-resolution preview before proceeding to work on the full resolution preview. This defaults to on; there's really no reason to ever turn this off.
-* *Preview render resolution*: You can select the size of the preview you would like. Smaller resolution here looks softer but responds more quickly, while higher resolution looks sharper but reduces responsiveness. The default is 1500 pixels on the long side.
+* *Render small preview first*: To make the view respond more quickly to slider motion, render and display a low-resolution preview before proceeding to work on the full resolution preview. This defaults to on; turn this off mainly if you are running out of memory even after turning on *Reduce memory usage*.
+* *Preview render resolution*: You can select the size of the fast preview you would like. Smaller resolutions will look softer but sliders will respond more quickly and RAM usage will be reduced, while higher resolutions look sharper but reduce responsiveness. The default is 1500 pixels on the long side. The full resolution preview is still computed afterwards regardless of this setting.
 
 Pressing the *Save Settings* button will record the changes. *User Interface Scale*, *Reduce memory usage*, *Render small preview first*, and *Preview render resolution* will not change until the program is restarted, but smoothing of the editor image will be applied immediately.
 
-In the second column of the *Settings* tab you'll find tools that relate to Lensfun, the database of lens corrections.
+In the second column of the *Settings* tab you'll find tools that relate to secondary databases of lens and camera info.
+
+The top two are related to Lensfun, the database of lens corrections.
 
 * *Check for lens correction updates* lets you find out whether there are new lens corrections available.
 * *Update lens correction database* will download the latest database to your computer. Restart Filmulator after doing this to take advantage of the new lens correction info.
+
+The third is for camera constants that for now primarily improve the handling of bright highlights for certain cameras. If you notice purple clipped highlights, try downloading the latest camera constants to correct for it.
