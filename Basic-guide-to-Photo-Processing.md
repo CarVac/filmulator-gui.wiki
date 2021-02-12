@@ -4,11 +4,11 @@ Rather than adjusting the sliders and directly seeing effect on the final result
 
 Filmulator's list of tools are ordered strictly in the same sequence that they are applied to the data. Simply work your way down the tools, adjusting and compensating.
 
-![Tool list](https://i.imgur.com/Jaaz7yA.png)
+![Tool list](https://i.imgur.com/LWUVqBU.png)
 
 ## Top controls
 
-There are five controls at the top of the image, to the left of the main histogram.
+There are seven controls at the top of the image, to the left of the main histogram.
 
 The first, and most complex, is the *Lens Selection Dropdown*.
 
@@ -34,10 +34,15 @@ Pressing the *Remember preferred lens* button will associate lens model and all 
 Aside from the *Lens Selection Dropdown*, there are four more controls at the top of the image. Listed from left to right:
 
 * The light/dark circle controls the background brightness of the editing area. Often, setting a light background is useful for previewing how your images will look in a print, or as seen on a white-background webpage. Keyboard shortcut: B
+* The *Custom White Balance* tool will sample a 21x21 pixel area of the image based on where you click on the image. You can cancel this by pressing the button again. When you sample a white balance, it is immediately applied to the current image, but it's also temporarily stored so that the sampled white balance can be applied to other images taken by the same camera model. The white balance setting is remembered until another sample is taken from a photo by the same camera model, until manually overwritten by the *Store WB* button in the toolbar on a photo by the same camera model, or until Filmulator is closed. Keyboard shortcut: W
 * The *Crop* tool is a sophisticated tool despite only being activated by one button. When cropping is active (indicated by the button turning orange), moving the mouse just outside of the image will show crop handles. Grab the handles at the edges to resize the width or height of the crop, or grab the handles at the corners to resize both width and height together. Their behavior is influenced by the Ctrl and Shift modifier keys. When dragging a corner, the Shift key will cause the crop box to snap to the nearest common aspect ratio (3:1, 2.76:1, 2.35:1, 2:1, 16:9, golden ratio, 3:2, 4:3, 5:4, and 1:1) in both landscape and portrait orientations. If you like the current aspect ratio, you can lock it by holding Ctrl and it won't change. If you hold Ctrl and drag one of the edges, instead of resizing the crop you will slide it in one direction. If you hold Ctrl and drag the remaining image area, you can then move the crop in both directions. While moving the crop, hold Shift to snap to the image center, both vertically and horizontally. When done cropping, click on the crop button again to return to normal editing. Keyboard shortcut: C
 * The *Rotate left* button will rotate the image 90 degrees to the left.
 * The *Leveling* tool lets you finely adjust the image rotation. When leveling is active (indicated by the button turning orange), begin by placing the guide lines on the image by clicking. Then drag the lines about the center in order to line them up with whatever you want vertical or horizontal. You can reposition the guide lines by dragging near their intersection. Reset the rotation to zero by double-right-clicking, or using the shortcut Shift+L. When done leveling, click on the leveling button again in order to return to normal editing. Keyboard shortcut: L
 * The *Rotate right* button will rotate the image 90 degrees to the right.
+
+## Main Histogram
+
+At the top right is a histogram of the output image data. This shows you how bright the image is overall.
 
 ## Raw histogram
 
@@ -65,6 +70,8 @@ The goal of all of the tools before the pre-filmulation histogram is to optimize
 | 1 | This unclips the highlights, which is occasionally useful when red or blue channels are not clipped and you're adjusting white balance strongly. |
 | 2 | This does color reconstruction, which easily handles one clipped channel and sometimes two clipped channels. |
 
+* *Store WB* will let you save white balance parameters for later use on other images taken by the same camera. The *Store WB* button will overwrite any previous white balance parameters from the same camera model, whether saved by this button or by the custom white balance button at the top of the image viewport.
+* *Recall WB*, if available, will immediately apply the stored white balance parameters.
 * *Temperature* and *Tint* go together to control white balance. The reset button resets to the camera's selected WB. The Kelvin temperatures are *very* approximate, and for some cameras waaaay off.
 * *Exposure Compensation* should be used like one would use exposure compensation on a camera: to "properly expose the film". In this case, the film is the pre-filmulation histogram immediately below the slider. Consider that like you would your camera histogram: "expose-to-the-right". The main difference is that "underexposure" doesn't result in noise; it merely makes the highlights more linear (they get darkened less).
 
