@@ -74,7 +74,7 @@ O objetivo de todas as ferramentas antes do histograma de pré-filmulação é o
 
 * *A Distorção perfilada*, se disponível, corrigirá a distorção geométrica (curvatura de linhas que na verdade eram retas) para as lentes listadas na lista suspensa de seleção de lentes no topo da janela de edição. 
 
-* *A recuperação de realce* estima o brilho mais alto do que a câmera normalmente grava, com base no recorte de diferentes canais de cores em momentos diferentes. Geralmente, isso funciona melhor quando apenas um canal de cor é cortado. Se a recuperação de realce for bem-sucedida, você pode reduzir a compensação de exposição para aproveitar as vantagens do novo espaço livre de realce. 
+* *A Recuperação de Realce* estima o brilho mais alto do que a câmera normalmente grava, com base no recorte de diferentes canais de cores em momentos diferentes. Geralmente, isso funciona melhor quando apenas um canal de cor é cortado. Se a recuperação de realce for bem-sucedida, você pode reduzir a compensação de exposição para aproveitar as vantagens do novo espaço livre de realce. 
 
 | Configuração de recuperação de realce | Efeito |
 | :---: | --- |
@@ -86,9 +86,9 @@ O objetivo de todas as ferramentas antes do histograma de pré-filmulação é o
 
 * *Lembrar WB*, se disponível, aplicará imediatamente os parâmetros de balanço de branco armazenados.
 
-* *A temperatura e o tom* juntos vão controlar o equilíbrio do branco. O botão de redefinir ajusta para o WB selecionado pela câmera. As temperaturas Kelvin serão muito aproximadas e para algumas câmeras podem ser errôneos.
+* *A Temperatura e o Tom* juntos vão controlar o equilíbrio do branco. O botão de redefinir ajusta para o WB selecionado pela câmera. As temperaturas Kelvin serão muito aproximadas e para algumas câmeras podem ser errôneos.
 
-* *A compensação de exposição* deve ser usada como se usa a compensação de exposição em uma câmera: para "expor o filme adequadamente". Nesse caso, a repesentação do filme é o histograma de pré-filmulação imediatamente abaixo do controle deslizante. Considere isso como faria com o histograma de sua câmera: p. ex. "expor à direita". A principal diferença é que a "subexposição" não resulta em ruído; simplesmente torna os realces mais lineares (eles ficam menos escurecidos).
+* *A Compensação de Exposição* deve ser usada como se usa a compensação de exposição em uma câmera: para "expor o filme adequadamente". Nesse caso, a repesentação do filme é o histograma de pré-filmulação imediatamente abaixo do controle deslizante. Considere isso como faria com o histograma de sua câmera: p. ex. "expor à direita". A principal diferença é que a "subexposição" não resulta em ruído; simplesmente torna os realces mais lineares (eles ficam menos escurecidos).
 
 # Parâmetros de Filmulação
 
@@ -100,60 +100,30 @@ No entanto, a solução reveladora também se difunde entre locais adjacentes no
 
 Agora chegamos aos controles deslizantes:
 
-    o Ponto de Atenuação de Sombra controla o quanto as sombras são presentes, dando à imagem um "pé da curva" semelhante ao contraste de um filme real. Isso tem um pequeno efeito nas partes mais claras da imagem e um efeito mais forte nas sombras.
-    O Ponto de Atenuação de Realce controla onde e como os realces gradualmente começam a decair. Quanto mais alto, mais repentino é o decaimento. Em 1, ele apenas satura na borda direita do histograma. Quanto mais baixo for, mais gradualmente eles começam a decair. Isso tem o efeito de dessaturar suavemente os realces, o que pode tornar o recorte de realces menos feio.
-    Área do Filme controla a escala da difusão em relação ao tamanho da imagem. Na vida real, a difusão é de tamanho relativamente constante, mas será menor em relação à imagem para negativos maiores. Com esta ferramenta, você pode controlar se deseja enfatizar grandes regiões gerais ou detalhes mais finos.
-    Drama e Overdrive controlam a reposição do "revelador". Quanto maior o drama, menos reabastecimento ocorre e, portanto, os destaques são mais atenuados. Overdrive coloca isso em alta velocidade para aumentar o efeito.
+* O Ponto de Atenuação de Sombra controla o quanto as sombras são presentes, dando à imagem um "pé da curva" semelhante ao contraste de um filme real. Isso tem um pequeno efeito nas partes mais claras da imagem e um efeito mais forte nas sombras.
+* O Ponto de Atenuação de Realce controla onde e como os realces gradualmente começam a decair. Quanto mais alto, mais repentino é o decaimento. Em 1, ele apenas satura na borda direita do histograma. Quanto mais baixo for, mais gradualmente eles começam a decair. Isso tem o efeito de dessaturar suavemente os realces, o que pode tornar o recorte de realces menos feio.
+* Área do Filme controla a escala da difusão em relação ao tamanho da imagem. Na vida real, a difusão é de tamanho relativamente constante, mas será menor em relação à imagem para negativos maiores. Com esta ferramenta, você pode controlar se deseja enfatizar grandes regiões gerais ou detalhes mais finos.
+* Drama e Overdrive controlam a reposição do "revelador". Quanto maior o drama, menos reabastecimento ocorre e, portanto, os destaques são mais atenuados. Overdrive coloca isso em alta velocidade para aumentar o efeito.
 
 Com a área de filme padrão, você pode empurrar o drama o quanto quiser, mesmo com overdrive, mas ocasionalmente as fotos parecerão processadas demais. No entanto, com áreas de filme maiores (especialmente em formato grande), você deve se conter no drama ou então as imagens serão globalmente muito planas com bordas de alto contraste, se aproximando do maldito "look HDR". Por outro lado, quando você usa áreas de filme pequenas, você precisará usar mais drama do que no tamanho de filme padrão.
 
 # Pós-filmulação
 
-## Pontos de corte no preto e no branco
-
-A primeira coisa a fazer depois de definir o drama é escolher o ponto de recorte branco. Isso é aproximadamente equivalente a escolher a exposição em uma impressão em papel. Diminua o ponto branco e toda a imagem fica mais brilhante. Aumente o ponto branco e toda a imagem ficará mais escura.
-
-O ponto de corte preto é usado para cortar o ruído de sombra e neblina.
-
-## Sombra e brilho de realce
-
-Esses controles deslizantes afetam os pontos de 25% e 50% e são seguidos por uma curva de clareamento geral, de modo que o controle deslizante de sombra realmente afeta os tons médios, bem como as sombras. O controle deslizante de realce afeta levemente os realces.
-
-Controles específicos de cor e monocromático
-
-Por padrão, o botão Monocromático está desligado e você vê Vibrância e * Saturação.
-
-    A vibração controla a intensidade das cores, mas apenas nas áreas menos intensas da imagem.
-    A saturação controla a intensidade de todas as cores, incluindo aquelas que já estão com cores muito intensas.
-
-Ao ativar Monocromático, você obtém um novo conjunto de três controles deslizantes, Peso Vermelho, Peso Verde e Peso Azul. Ajuste estes
-
-Se você observar o histograma abaixo dos parâmetros de Filmulação conforme os altera, poderá ver qual é o efeito deles nos realces. Você verá as regiões mais brilhantes se acomodando na parte mais espessa do histograma com configurações de drama mais altas e com áreas de filme maiores.
-
-# Pós-filmulação
-
-### Pontos de corte em preto e branco
+### Pontos de Corte em Preto e Branco
 
 A primeira coisa a fazer depois de definir o drama é escolher o ponto de recorte branco. Isso é aproximadamente equivalente a escolher a exposição de uma impressão. Diminua o ponto branco e toda a imagem fica mais brilhante. Aumente o ponto branco e toda a imagem ficará mais escura.
 
 O ponto de corte preto é usado para cortar o ruído de sombra e de fog / haze.
 
-### Sombra e brilho de destaque
+### Sombra e Brilho de Realce
 
-Esses controles deslizantes afetam os pontos de 25% e 50% e são seguidos por uma curva de clareamento geral, de modo que o controle deslizante de sombra realmente afeta os tons médios, bem como as sombras. O controle deslizante de realce afeta levemente os realces.
-
-### Controles específicos de cor e monocromático
-
-Por padrão, o botão Monocromático está desligado e você vê Vibrância e * Saturação.
-
-* A vibração controla a intensidade das cores, mas apenas nas áreas menos intensas da imagem.
-* A saturação controla a intensidade de todas as cores, incluindo aquelas que já estão com cores muito intensas.
+Esses controles deslizantes afetam os pontos de 25% e 50% no histograma e são seguidos por uma curva de clareamento geral, de modo que o controle deslizante de sombra realmente afeta os tons médios, bem como as sombras. O controle deslizante de realce afeta levemente os realces.
 
 ### Controles específicos de cor e monocromático
 
-Por padrão, a chave * Monocromático * está desligada e você vê * Vibrância * e * Saturação.
+Por padrão, a chave *Monocromático* está desligada e você vê *Vibração* e *Saturação*.
 
 * *Vibração* controla a intensidade das cores, mas apenas nas áreas menos intensas da imagem.
 * *Saturação* controla a intensidade de todas as cores, incluindo aquelas que já estão com cores muito intensas.
 
-Ao ativar * Monocromático *, você obtém um novo conjunto de três controles deslizantes, * Peso do vermelho *, * Peso do verde * e * Peso do azul *. Ajuste-os para influenciar quais cores têm um efeito mais forte na imagem de saída. Observe que você pode exagerar a influência de uma cor definindo seu valor acima de 1 e definindo as outras duas cores como negativo. 
+Ao ativar *Monocromático*, você obtém um novo conjunto de três controles deslizantes, *Peso do vermelho*, *Peso do verde* e *Peso do azul*. Ajuste-os para influenciar quais cores têm um efeito mais forte na imagem de saída. Observe que você pode exagerar a influência de uma cor definindo seu valor acima de 1 e definindo as outras duas cores como negativo. 
