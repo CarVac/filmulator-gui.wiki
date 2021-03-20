@@ -60,25 +60,25 @@ O eixo horizontal do histograma é linear: se o histograma termina no ponto méd
 
 Normalmente, o canal verde em uma câmera é muito mais sensível do que os outros canais, então você descobrirá que ele é cortado primeiro neste histograma. Mesmo assuntos extremamente vermelhos geralmente são expostos igualmente em vermelho e verde, então use isso para ajustar a forma como você expõe no futuro.
 
-Geralmente a ferramenta Recuperação de Destaque não faz nada, se não houver nenhum recorte real e saiba que funciona melhor quando apenas um canal é recortado.
+Geralmente a ferramenta Recuperação de Realces não faz nada, se não houver nenhum recorte real e saiba que funciona melhor quando apenas um canal é recortado.
 
 # Pré-Filmulação
 
 O objetivo de todas as ferramentas antes do histograma de pré-filmulação é otimizar a "exposição" do filme.
 
-* *A correção automática de AC* detectará e cancelará automaticamente a aberração cromática lateral. Em 0 está desativado, 1 executa o algoritmo uma vez e valores mais altos iteram o algoritmo várias vezes, o que pode ajudar a lidar com a aberração cromática teimosa. Isso está disponível apenas para arquivos RAW de matriz Bayer e não estará visível se não for Bayer. Câmeras monocromáticas, X-Trans, raws coloridos (como do X-Transformer) e formatos SRAW de certas marcas não terão essa opção disponível. Isso é mutuamente exclusivo com o AC com perfil; se você ativá-lo, o CA com perfil (se disponível) será desativado automaticamente.
+* A *Correção automática de AC* detectará e cancelará automaticamente a aberração cromática lateral. Em 0 está desativado, 1 executa o algoritmo uma vez e valores mais altos iteram o algoritmo várias vezes, o que pode ajudar a lidar com a aberração cromática teimosa. Isso está disponível apenas para arquivos RAW de matriz Bayer e não estará visível se não for Bayer. Câmeras monocromáticas, X-Trans, raws coloridos (como do X-Transformer) e formatos SRAW de certas marcas não terão essa opção disponível. Isso é mutuamente exclusivo com o AC com perfil; se você ativá-lo, o CA com perfil (se disponível) será desativado automaticamente.
 
-* *O AC com perfil* é uma correção de aberração cromática baseada em perfis de correção para as lentes listadas na lista suspensa de seleção de lentes na parte superior da janela de edição. Isso é mutuamente exclusivo com a correção automática de CA; se você ativá-lo, a correção automática de CA será desativada automaticamente. Geralmente, isso tem um desempenho pior do que a correção automática de CA, mas para raws que não são da Bayer, esta pode ser sua única opção, se disponível.
+* O *AC com perfil* é uma correção de aberração cromática baseada em perfis de correção para as lentes listadas na lista suspensa de seleção de lentes na parte superior da janela de edição. Isso é mutuamente exclusivo com a correção automática de CA; se você ativá-lo, a correção automática de CA será desativada automaticamente. Geralmente, isso tem um desempenho pior do que a correção automática de CA, mas para raws que não são da Bayer, esta pode ser sua única opção, se disponível.
 
-* *A Vinheta com perfil*, se disponível, neutraliza o escurecimento do canto com base nos perfis de correção para as lentes listadas na lista suspensa de seleção de lentes na parte superior da janela de edição.
+* A *Vinheta com perfil*, se disponível, neutraliza o escurecimento do canto com base nos perfis de correção para as lentes listadas na lista suspensa de seleção de lentes na parte superior da janela de edição.
 
-* *A Distorção perfilada*, se disponível, corrigirá a distorção geométrica (curvatura de linhas que na verdade eram retas) para as lentes listadas na lista suspensa de seleção de lentes no topo da janela de edição. 
+* A *Distorção perfilada*, se disponível, corrigirá a distorção geométrica (curvatura de linhas que na verdade eram retas) para as lentes listadas na lista suspensa de seleção de lentes no topo da janela de edição. 
 
-* *A Recuperação de Realce* estima o brilho mais alto do que a câmera normalmente grava, com base no recorte de diferentes canais de cores em momentos diferentes. Geralmente, isso funciona melhor quando apenas um canal de cor é cortado. Se a recuperação de realce for bem-sucedida, você pode reduzir a compensação de exposição para aproveitar as vantagens do novo espaço livre de realce. 
+* A *Recuperação de Realce* estima o brilho mais alto do que a câmera normalmente grava, com base no recorte de diferentes canais de cores em momentos diferentes. Geralmente, isso funciona melhor quando apenas um canal de cor é cortado. Se a recuperação de realce for bem-sucedida, você pode reduzir a compensação de exposição para aproveitar as vantagens do novo espaço livre de realce. 
 
 | Configuração de recuperação de realce | Efeito |
 | :---: | --- |
-| 0 | Isso corta todos os destaques imediatamente após o balanço de branco preliminar da câmera, potencialmente perdendo dados válidos em outros canais.
+| 0 | Isso corta todos os realces imediatamente após o balanço de branco preliminar da câmera, potencialmente perdendo dados válidos em outros canais.
 | 1 | Isso desfaz os realces, o que ocasionalmente é útil quando os canais vermelhos ou azuis não são cortados e você está ajustando fortemente o balanço de branco.
 | 2 | Isso faz a reconstrução de cores, que lida facilmente com um canal cortado e às vezes dois canais cortados. 
 
@@ -96,24 +96,24 @@ Depois de "expor" o filme, o programa simula a revelação do filme. Se você n�
 
 É aqui que a mágica acontece: as regiões brilhantes consomem mais do revelador químico imediatamente próximo à superfície do filme. Esse esgotamento reduz a taxa de desenvolvimento ali, reduzindo um pouco o brilho final. Por outro lado, as regiões escuras não consomem muito do revelador e ficarão mais claras em relação à proporção original.
 
-No entanto, a solução reveladora também se difunde entre locais adjacentes no filme e também é reabastecida com o líquido a granel que não reage ativamente com o filme. A difusão ao longo do filme aumenta o contraste local, enquanto a reposição do revelador em massa reduz esse efeito geral.
+No entanto, a solução reveladora também se difunde entre locais adjacentes no filme e também é reabastecida com parte da solução que não reage ativamente com o filme. A difusão ao longo do filme aumenta o contraste local, enquanto a rápida reposição do revelador reduz esse efeito geral.
 
 Agora chegamos aos controles deslizantes:
 
 * O Ponto de Atenuação de Sombra controla o quanto as sombras são presentes, dando à imagem um "pé da curva" semelhante ao contraste de um filme real. Isso tem um pequeno efeito nas partes mais claras da imagem e um efeito mais forte nas sombras.
 * O Ponto de Atenuação de Realce controla onde e como os realces gradualmente começam a decair. Quanto mais alto, mais repentino é o decaimento. Em 1, ele apenas satura na borda direita do histograma. Quanto mais baixo for, mais gradualmente eles começam a decair. Isso tem o efeito de dessaturar suavemente os realces, o que pode tornar o recorte de realces menos feio.
 * Área do Filme controla a escala da difusão em relação ao tamanho da imagem. Na vida real, a difusão é de tamanho relativamente constante, mas será menor em relação à imagem para negativos maiores. Com esta ferramenta, você pode controlar se deseja enfatizar grandes regiões gerais ou detalhes mais finos.
-* Drama e Overdrive controlam a reposição do "revelador". Quanto maior o drama, menos reabastecimento ocorre e, portanto, os destaques são mais atenuados. Overdrive coloca isso em alta velocidade para aumentar o efeito.
+* Drama e Overdrive controlam a reposição do "revelador". Quanto maior o drama, menos reabastecimento ocorre e, portanto, os destaques são mais atenuados. Overdrive coloca isso em alta velocidade para acentuar o efeito.
 
-Com a área de filme padrão, você pode empurrar o drama o quanto quiser, mesmo com overdrive, mas ocasionalmente as fotos parecerão processadas demais. No entanto, com áreas de filme maiores (especialmente em formato grande), você deve se conter no drama ou então as imagens serão globalmente muito planas com bordas de alto contraste, se aproximando do maldito "look HDR". Por outro lado, quando você usa áreas de filme pequenas, você precisará usar mais drama do que no tamanho de filme padrão.
+Com a Área de filme padrão, você pode empurrar o Drama o quanto quiser, mesmo com Overdrive, mas ocasionalmente as fotos parecerão processadas demais. No entanto, com áreas de filme maiores (especialmente em formato grande), você deve se conter no Drama ou então as imagens serão globalmente muito "achatadas" com bordas de alto contraste, se aproximando do infame "look HDR". Por outro lado, quando você usa áreas de filme pequenas, você precisará usar mais drama do que no tamanho de filme padrão.
 
 # Pós-filmulação
 
 ### Pontos de Corte em Preto e Branco
 
-A primeira coisa a fazer depois de definir o drama é escolher o ponto de recorte branco. Isso é aproximadamente equivalente a escolher a exposição de uma impressão. Diminua o ponto branco e toda a imagem fica mais brilhante. Aumente o ponto branco e toda a imagem ficará mais escura.
+A primeira coisa a fazer depois de definir o Drama é escolher o Ponto de recorte branco. Isso é aproximadamente equivalente a escolher a exposição de uma impressão. Diminua o ponto branco e toda a imagem fica mais brilhante. Aumente o ponto branco e toda a imagem ficará mais escura.
 
-O ponto de corte preto é usado para cortar o ruído de sombra e de fog / haze.
+O ponto de corte preto é usado para cortar o ruído de sombra e de fog/haze.
 
 ### Sombra e Brilho de Realce
 
