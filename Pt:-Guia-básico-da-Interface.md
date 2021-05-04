@@ -1,13 +1,13 @@
 A interface do usuário consiste em quatro guias, que são
 
-     * [Importar](https://github.com/CarVac/filmulator-gui/wiki/Pt%3A-Guia-básico-da-Interface#Importar)
-     * [Organizar](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#Organizar)
-     * [Filmulator](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#filmulator)
-     * [Configurações](https://github.com/CarVac/filmulator-gui/wiki/Pt%3A-Guia-básico-da-Interface#configuracoes)
+* [Importar](https://github.com/CarVac/filmulator-gui/wiki/Pt%3A-Guia-básico-da-Interface#Importar)
+* [Organizar](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#Organizar)
+* [Filmulator](https://github.com/CarVac/filmulator-gui/wiki/Basic-guide-to-the-User-Interface#Filmulator)
+* [Configurações](https://github.com/CarVac/filmulator-gui/wiki/Pt%3A-Guia-básico-da-Interface#Configurações)
 
 Eles controlam o módulos do Filmulator. Você pode alternar entre eles a qualquer momento sem perder o trabalho.
 
-Na parte inferior, em todos os módulos, está a # Fila. A fila mostra as imagens que você deseja processar.
+Na parte inferior, em todos os módulos, está a [Fila](https://github.com/CarVac/filmulator-gui/wiki/Pt%3A-Guia-básico-da-Interface#Fila). A fila mostra as imagens que você deseja processar.
 
 A maioria dos botões e ferramentas tem dicas completas que fornecem informações úteis quando você passa o mouse sobre os nomes; se você se esquecer de algo, leia esta referência rápida. 
 
@@ -42,32 +42,58 @@ A caixa de entrada de texto opcional Backup Directory, visível quando Copiar pa
 
 A caixa de entrada de texto Estrutura do diretório, visível quando Copiar para o diretório é selecionado, define a estrutura do diretório dos arquivos. Isso tem uma flexibilidade considerável. Você pode usar descritores de string de data e hora (conforme mostrado na tabela abaixo), desde que estejam separados por pontuação, e também pode usar palavras e frases entre 'aspas simples'. Se você espera importar um grande número de arquivos em relativamente poucos diretórios, como as fotos de férias inteiras em uma pasta dedicada, sugere-se habilitar a opção Anexar identificador exclusivo.
 
+
+| Expression | Output 
+| ---------- | ------ |
+| d | the day as a number without a leading zero (1 to 31) |
+| dd | the day as a number with a leading zero (01 to 31) |
+| ddd | the abbreviated localized day name ('Mon' to 'Sun') |
+| dddd | the long localized day name ('Monday' to 'Sunday') |
+| M | the month as a number without a leading zero (1 to 12) |
+| MM | the month as a number with a leading zero (01 to 12) |
+| MMM | the abbreviated localized month name ('Jan' to 'Dec') |
+| MMMM | the long localized month name ('January to 'December') |
+| yy | the year as a two-digit number (00 to 99) |
+| yyyy | the year as a four digit number |
+| h | the hour without a leading zero (0 to 23 or 1 to 12 if AM/PM display) |
+| hh | the hour with a leading zero (00 to 23 or 01 to 12 if AM/PM display) |
+| H | the hour without a leading zero (0 to 23, even if AM/PM display) |
+| HH | the hour with a leading zero (00 to 23, even if AM/PM display) |
+| m | the minute without a leading zero (0 to 59) |
+| mm | the minute with a leading zero (00 to 59) |
+| s | the second without a leading zero (0 to 59) |
+| ss | the second with a leading zero (00 to 59) |
+| AP or A | use AM/PM display. *AP* or *A* will be replaced by either 'AM' or 'PM'. |
+| ap or a | use am/pm display. *ap* or *a* will be replaced by either 'am' or 'pm'. |
+
 A opção Anexar identificador exclusivo, visível quando Copiar para o diretório é selecionado, permite acrescentar uma sequencia única de algarismos ao final do nome do arquivo. Isso é útil ao tirar muitas fotos por dia com várias câmeras da mesma marca; caso contrário, você pode obter conflitos de nome de arquivo.
 
 A opção Atualizar locais de arquivo, visível quando Importar no local é selecionado, percorrerá os arquivos selecionados e atualizará seus locais conforme registrados no banco de dados, se já existirem. Isso é útil para gerenciar backups: use rsync periodicamente para copiar seu diretório principal de fotos (e imagens exportadas!) para um disco rígido externo e, em seguida, importe no local com locais de arquivos atualizados. Depois de fazer isso, você pode excluir as fotos do diretório principal de processamento. Basta reconectar o seu HD externo se quiser ter acesso às fotos no Filmulator.
 
-    A opção Enfileirar fotos importadas permite que você escolha se deseja ou não enfileirar cada foto à medida que ela é importada, ou esperar até mais tarde para enfileirá-las. Se você deseja processar apenas alguns de um lote de importação grande, desative essa opção. Ao atualizar os locais dos arquivos em massa (consulte o parágrafo anterior), é sugerido que você desligue isso.
+A opção Enfileirar fotos importadas permite que você escolha se deseja ou não enfileirar cada foto à medida que ela é importada, ou esperar até mais tarde para enfileirá-las. Se você deseja processar apenas alguns de um lote de importação grande, desative essa opção. Ao atualizar os locais dos arquivos em massa (consulte o parágrafo anterior), é sugerido que você desligue isso.
 
-    Importar. Pressione este botão para iniciar a importação. Pressioná-lo uma segunda vez causa pouco dano; ele examinará rapidamente o mesmo diretório de origem uma segunda vez, mas não processará as fotos uma segunda vez.
-    A barra de progresso. Passe o mouse sobre ele para ver uma versão numérica de seu progresso.
+Importar. Pressione este botão para iniciar a importação. Pressioná-lo uma segunda vez causa pouco dano; ele examinará rapidamente o mesmo diretório de origem uma segunda vez, mas não processará as fotos uma segunda vez.
+A barra de progresso. Passe o mouse sobre ele para ver uma versão numérica de seu progresso.
 
 A mecânica de importação é descrita aqui:
 
-    Se um arquivo com o mesmo nome já existir no mesmo local do backup, o novo não o substituirá.
-    SE não houver um arquivo com o mesmo nome no mesmo local do backup, o arquivo será copiado.
-    Se o arquivo tiver uma correspondência exata no banco de dados, a nova versão será copiada para o destino principal, esteja ou não lá.
-    Se o arquivo não tiver uma correspondência exata no banco de dados, ele será processado para gerar uma miniatura, copiado para o diretório de destino e inserido no banco de dados.
+Se um arquivo com o mesmo nome já existir no mesmo local do backup, o novo não o substituirá.
+Se não houver um arquivo com o mesmo nome no mesmo local do backup, o arquivo será copiado.
+Se o arquivo tiver uma correspondência exata no banco de dados, a nova versão será copiada para o destino principal, esteja ou não lá.
+Se o arquivo não tiver uma correspondência exata no banco de dados, ele será processado para gerar uma miniatura, copiado para o diretório de destino e inserido no banco de dados.
 
 Se atualizar os locais dos arquivos:
 
-    Se um arquivo compartilhar o mesmo conteúdo de um que já existe no banco de dados, o banco de dados mudará a entrada dessa foto para apontar para o arquivo recém-importado.
-    Se o arquivo não tiver o mesmo conteúdo de um que já existe no banco de dados, ele será ignorado.
+Se um arquivo compartilhar o mesmo conteúdo de um que já existe no banco de dados, o banco de dados mudará a entrada dessa foto para apontar para o arquivo recém-importado.
+Se o arquivo não tiver o mesmo conteúdo de um que já existe no banco de dados, ele será ignorado.
 
 
-#Organize
+# Organizar
 
 A guia Organizar apresenta um painel à esquerda para filtrar e organizar, um histograma na parte superior mostrando quantas fotos você tirou em cada dia e uma exibição mostrando as imagens que você filtrou.
+
 Painel esquerdo
+
 Fuso horário
 
 O controle deslizante de fuso horário controla quando meia-noite é para dividir as fotos entre dias diferentes.
@@ -108,15 +134,16 @@ As fotos são mostradas lado a lado na fila. As fotos enfileiradas mais recentem
 Para ativar uma imagem para operar, clique duas vezes nela. Isso não é mantido nas sessões; se você reiniciar o programa, terá que encontrar a imagem na qual estava trabalhando. A imagem selecionada terá uma barra laranja no topo de sua entrada na fila.
 
 Você pode clicar com o botão direito em uma foto para acessar várias operações em um menu de contexto.
- Esquecer fotos fará com que o Filmulator esqueça todas as fotos marcadas com um X e que estão atualmente na fila. Isso não excluirá nenhum arquivo, mas esquecerá os parâmetros de processamento usados ​​para esses arquivos.
-    Limpar toda a fila remove todas as imagens da fila. Para evitar a ativação acidental, ele possui um bloqueio temporizado. Para operá-lo, pressione o botão uma vez, aguarde 3 segundos, até que "... aguarde um momento ..." desapareça, a seguir clique no botão enquanto diz "Tem certeza?". Se você clicar mais cedo enquanto o botão diz "... Espere um momento ...", ele retorna ao estado inicial bloqueado. Da mesma forma, se você esperar muito tempo após a mensagem "Tem certeza?" o texto for exibido, ele também voltará ao estado inicial.
-    Remover da fila simplesmente remove aquela foto da fila.
-    Copiar todas as configurações permite copiar todas as configurações de processamento da imagem selecionada. A cópia parcial ainda não foi implementada ...
-    As configurações de colagem, desabilitadas por padrão, permitem colar todas as configurações copiadas em uma imagem selecionada. Você pode fazer isso várias vezes sem precisar copiar várias vezes, mas depois de alternar a foto ativa ou mover um controle deslizante na guia Filmulate, ela 'esquecerá' e você terá que copiar novamente.
-    A linha inferior de botões X e 0 a 5 permite que você dê uma classificação à foto selecionada (que é transferida para a guia Organizar). A classificação atual está desabilitada. Se você definir a classificação como X, isso torna a imagem elegível para esquecimento, desde que permaneça na fila.
+Esquecer fotos fará com que o Filmulator esqueça todas as fotos marcadas com um X e que estão atualmente na fila. Isso não excluirá nenhum arquivo, mas esquecerá os parâmetros de processamento usados ​​para esses arquivos.
+Limpar toda a fila remove todas as imagens da fila. Para evitar a ativação acidental, ele possui um bloqueio temporizado. Para operá-lo, pressione o botão uma vez, aguarde 3 segundos, até que "... aguarde um momento ..." desapareça, a seguir clique no botão enquanto diz "Tem certeza?". Se você clicar mais cedo enquanto o botão diz "... Espere um momento ...", ele retorna ao estado inicial bloqueado. Da mesma forma, se você esperar muito tempo após a mensagem "Tem certeza?" o texto for exibido, ele também voltará ao estado inicial.
+Remover da fila simplesmente remove aquela foto da fila.
+Copiar todas as configurações permite copiar todas as configurações de processamento da imagem selecionada. A cópia parcial ainda não foi implementada ...
+As configurações de colagem, desabilitadas por padrão, permitem colar todas as configurações copiadas em uma imagem selecionada. Você pode fazer isso várias vezes sem precisar copiar várias vezes, mas depois de alternar a foto ativa ou mover um controle deslizante na guia Filmulate, ela 'esquecerá' e você terá que copiar novamente.
+A linha inferior de botões X e 0 a 5 permite que você dê uma classificação à foto selecionada (que é transferida para a guia Organizar). A classificação atual está desabilitada. Se você definir a classificação como X, isso torna a imagem elegível para esquecimento, desde que permaneça na fila.
 
 Quando na guia Filmulate, você pode alternar entre as imagens ativas pressionando para a direita ou para a esquerda. Você também pode ajustar a classificação da imagem atual pressionando para cima ou para baixo ou, alternativamente, pressionando X ou 0 a 5 para definir diretamente a classificação.
-Filmular
+
+# Filmulator
 
 A guia Filmulate é onde você realmente edita as fotos. Isso fornecerá apenas uma breve visão geral da interface; outro artigo descreve a melhor forma de processar fotos.
 Painel de ferramentas
@@ -148,8 +175,8 @@ Para navegar, clique e arraste o mouse. A imagem tem algum 'impulso', então, me
 
 O zoom pode ser executado de duas maneiras: clicando duas vezes e rolando. A rolagem ampliará livremente a imagem sobre o cursor do mouse; você pode aumentar o zoom até que tudo que você possa ver seja um pixel, e você pode diminuir o zoom até que a imagem inteira seja menor do que um pixel. Um clique duplo ajustará a ampliação para caber na tela ou 1: 1, útil se você aumentar ou diminuir o zoom muito.
 
-    A rolagem sempre amplia o cursor do mouse. Se você aumentar o zoom fora da imagem, simplesmente arraste um pouco e ela se encaixará na borda mais próxima da imagem.
-    Rolar para fora amplia o cursor do mouse, exceto se alguma borda estiver visível após o zoom, ele se ajusta à borda mais próxima. Se a imagem for menor do que a janela de exibição, ela irá recentralizar a imagem.
+A rolagem sempre amplia o cursor do mouse. Se você aumentar o zoom fora da imagem, simplesmente arraste um pouco e ela se encaixará na borda mais próxima da imagem.
+Rolar para fora amplia o cursor do mouse, exceto se alguma borda estiver visível após o zoom, ele se ajusta à borda mais próxima. Se a imagem for menor do que a janela de exibição, ela irá recentralizar a imagem.
     Clicar duas vezes quando a imagem for menor do que a tela retornará a imagem para caber na tela.
     Clicar duas vezes quando a imagem se ajusta à tela fará o zoom de 1: 1 sobre o mouse.
     Clicar duas vezes quando a imagem é maior do que a tela, mas menor que 1: 1, aumentará o zoom de 1: 1 sobre o mouse.
@@ -157,6 +184,7 @@ O zoom pode ser executado de duas maneiras: clicando duas vezes e rolando. A rol
     Clicar duas vezes quando a imagem for maior que 1: 1 retornará a 1: 1 sobre o mouse.
 
 # Configurações
+
 Escala da interface do usuário: quão grande em relação ao padrão para tornar a interface do usuário. Para uma tela de alto DPI ('retina'), um valor de 1,2 a 2,0 é típico, dependendo de quão bons são seus olhos e quão densa é exatamente a tela. Isso redimensiona todos os aspectos do programa, exceto para a escala 1: 1, que permanece em 1 pixel de imagem para um pixel de dispositivo. O botão de redefinir nesta ferramenta define de volta para o valor de escala da IU da última vez que as configurações foram salvas.
     Usar idioma do sistema: desligar essa opção definirá o idioma da interface do usuário do Filmulator para inglês, em vez de qualquer idioma para o qual seu computador esteja configurado.
     Imagem do editor suave: se deve ou não mapear a visualização do editor quando o zoom for menor que 1: 1. Para imagens ruidosas e objetos finos como fios no céu, desligar isso pode resultar em padrões ondulados ou outros artefatos. No entanto, ativá-lo afeta negativamente a nitidez da visualização, portanto, você pode preferir deixá-lo desativado, especialmente em telas de baixa resolução.
@@ -170,7 +198,7 @@ Na segunda coluna da guia Configurações, você encontrará ferramentas relacio
 
 Os dois primeiros estão relacionados ao Lensfun, o banco de dados de correções de lentes.
 
-    Verificar se há atualizações de correção de lente permite que você descubra se há novas correções de lente disponíveis.
-    Atualizar banco de dados de correção de lentes fará o download do banco de dados mais recente para o seu computador. Reinicie o Filmulator após fazer isso para aproveitar as vantagens das novas informações de correção de lente.
+Verificar se há atualizações de correção de lente permite que você descubra se há novas correções de lente disponíveis.
+Atualizar banco de dados de correção de lentes fará o download do banco de dados mais recente para o seu computador. Reinicie o Filmulator após fazer isso para aproveitar as vantagens das novas informações de correção de lente.
 
 O terceiro é para constantes de câmera que, por enquanto, principalmente melhoram o manuseio de destaques brilhantes para certas câmeras. Se você notar realces cortados em roxo, tente baixar as últimas constantes da câmera para corrigir isso.
