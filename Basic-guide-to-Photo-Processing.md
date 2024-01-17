@@ -105,7 +105,7 @@ These sliders affect the 25% and 50% points, and are followed up by an overall l
 
 ### Color- and Monochrome-specific controls
 
-By default, the *Monochrome* switch is off, and you see *Vibrance* and *Saturation.
+By default, the *Monochrome* switch is off, and you see *Vibrance* and *Saturation*.
 
 * *Vibrance* controls how intense the colors are, but only in the less-intense areas of the image.
 * *Saturation* controls how intense all colors are, including ones that are already very intensely colored.
